@@ -1,0 +1,1390 @@
+{
+  "topics": [
+    {
+      "id": "p1-1",
+      "part": 1,
+      "category": "Food",
+      "questions": [
+        "What is your favourite food?",
+        "What kind of food did you like when you were young?",
+        "Do you eat different foods at different times of the year?",
+        "Has your favourite food changed since you were a child?"
+      ],
+      "answer_en": "My absolute favourite food has to be dim sum. I love the variety of small dishes and how it's a social dining experience. When I was young, I was obsessed with my grandmother's homemade dumplings - the taste of them still brings back wonderful memories.",
+      "answer_cn": "我最喜欢的食物绝对是点心。我喜欢各种小吃的多样性，以及它所带来的社交用餐体验。小时候，我非常着迷于奶奶亲手做的饺子——那种味道至今仍能唤起美好的回忆。"
+    },
+    {
+      "id": "p1-2",
+      "part": 1,
+      "category": "Pets and Animals",
+      "questions": [
+        "What's your favourite animal? Why?",
+        "Where do you prefer to keep your pet, indoors or outdoors?",
+        "Have you ever had a pet before?",
+        "What is the most popular animal in China?"
+      ],
+      "answer_en": "My favourite animal has to be dogs, particularly golden retrievers. They're incredibly loyal and have such a gentle temperament. I've had dogs since I was a child, and I find their unconditional love truly heartwarming.",
+      "answer_cn": "我最喜欢的动物是狗，尤其是金毛寻回犬。它们非常忠诚，性情温和。从小我就养狗，我觉得它们无条件的爱真的很温暖人心。"
+    },
+    {
+      "id": "p1-3",
+      "part": 1,
+      "category": "Sports team",
+      "questions": [
+        "Have you ever been part of a sports team?",
+        "Is team sports popular in your culture?",
+        "Do you like watching team games? Why?",
+        "What are the differences between team sports and individual sports?"
+      ],
+      "answer_en": "Yes, I played basketball in high school and it was an incredible experience. Team sports definitely promote cooperation and strategic thinking. I still enjoy watching basketball games with friends - it's a great social activity.",
+      "answer_cn": "是的，我在高中时打过篮球，那是一段很棒的经历。团队运动确实能促进合作和战略思维。我现在仍然喜欢和朋友一起看篮球比赛——这是很好的社交活动。"
+    },
+    {
+      "id": "p1-4",
+      "part": 1,
+      "category": "Hobby",
+      "questions": [
+        "Do you have any hobbies?",
+        "Did you have any hobbies when you were a child?",
+        "Do you have a hobby that you've had since childhood?",
+        "Do you have the same hobbies as your family members?"
+      ],
+      "answer_en": "I have several hobbies including photography and playing the guitar. Interestingly, my dad shares my passion for photography - we often go out together to capture scenic shots on weekends.",
+      "answer_cn": "我有一些爱好，包括摄影和弹吉他。有趣的是，我爸爸和我一样热爱摄影——我们经常在周末一起外出拍摄风景。"
+    },
+    {
+      "id": "p1-5",
+      "part": 1,
+      "category": "Morning time",
+      "questions": [
+        "Do you like getting up early in the morning?",
+        "What do you usually do in the morning?",
+        "What did you do in the morning when you were a little? Why?",
+        "Do you spend your mornings doing the same things on both weekends and weekdays?"
+      ],
+      "answer_en": "I'm definitely not a morning person - I prefer staying up late. On weekdays, my mornings are quite rushed with commuting and getting ready for work. Weekends are different - I love sleeping in until noon.",
+      "answer_cn": "我绝对不是早起的人——我更喜欢熬夜。工作日早上，我的时间都很赶，要通勤和准备上班。周末就不一样了——我喜欢睡到中午。"
+    },
+    {
+      "id": "p1-6",
+      "part": 1,
+      "category": "Gifts",
+      "questions": [
+        "Have you ever sent handmade gifts to others?",
+        "Have you ever received a great gift?",
+        "What do you consider when choosing a gift?",
+        "Do you think you are good at choosing gifts?",
+        "What gift have you received recently?"
+      ],
+      "answer_en": "Last year, I handmade a photo album for my mom's birthday and she absolutely loved it. I think the most important thing when choosing a gift is considering the recipient's interests and personality.",
+      "answer_cn": "去年，我为妈妈的生日亲手制作了一本相册，她非常喜欢。我认为选择礼物时最重要的是考虑收礼人的兴趣和性格。"
+    },
+    {
+      "id": "p1-7",
+      "part": 1,
+      "category": "Reading",
+      "questions": [
+        "Do you like reading?",
+        "Do you prefer to read on paper or on a screen?",
+        "When do you need to read carefully, and when not?",
+        "Do you prefer scanning or detailed reading?"
+      ],
+      "answer_en": "I'm quite an avid reader, especially fiction novels. I prefer reading on paper because it's easier on my eyes and I find it easier to concentrate. For work emails, I usually just scan through.",
+      "answer_cn": "我是一个相当热爱阅读的人，尤其是小说。我更喜欢看纸质书，因为对眼睛更友好，而且我发现更容易集中注意力。对于工作邮件，我通常只是快速浏览。"
+    },
+    {
+      "id": "p1-8",
+      "part": 1,
+      "category": "Walking",
+      "questions": [
+        "Do you walk a lot?",
+        "Did you often go outside to have a walk when you were a child?",
+        "Why do people like to walk in parks?",
+        "Where would you like to take a long walk if you had the chance?",
+        "Where did you go for a walk lately?"
+      ],
+      "answer_en": "I try to walk whenever possible, especially to work. I used to take evening walks with my grandparents when I was young. Parks are great for walking because they're peaceful and away from traffic noise.",
+      "answer_cn": "我尽量走路，尤其是在去上班的时候。小时候我常常和爷爷奶奶一起散步。公园很适合散步，因为那里宁静，远离交通噪音。"
+    },
+    {
+      "id": "p1-9",
+      "part": 1,
+      "category": "Typing",
+      "questions": [
+        "Do you prefer typing or handwriting?",
+        "Do you type on a desktop or laptop keyboard every day?",
+        "When did you learn how to type on a keyboard?",
+        "How do you improve your typing?"
+      ],
+      "answer_en": "Definitely typing - it's so much faster and more convenient. I use a laptop daily for work. I learned touch typing in university and it dramatically improved my productivity.",
+      "answer_cn": "绝对是打字——更快更方便。我每天工作都用笔记本电脑。我在大学时学会了盲打，这大大提高了我的效率。"
+    },
+    {
+      "id": "p1-10",
+      "part": 1,
+      "category": "Scenery",
+      "questions": [
+        "Do you look out the window at the scenery when travelling by bus or car?",
+        "Do you prefer the mountains or the sea?",
+        "Do you like to take scenery pictures?",
+        "What are the most beautiful sights you have seen while traveling?"
+      ],
+      "answer_en": "I'm definitely a sea person - there's something incredibly calming about ocean views. I love taking photos of sunrises and sunsets by the beach. The most beautiful sight I've ever seen was the sunset over the West Lake in Hangzhou.",
+      "answer_cn": "我绝对是喜欢大海的人——海景有一种令人异常平静的感觉。我喜欢在海边拍摄日出和日落。我见过的最美的景色是杭州西湖的日落。"
+    },
+    {
+      "id": "p1-11",
+      "part": 1,
+      "category": "Building",
+      "questions": [
+        "Are there tall buildings near your home?",
+        "Do you take photos of buildings?",
+        "Is there a building that you would like to visit?",
+        "Do you want to live in a tall building?"
+      ],
+      "answer_en": "There are quite a few high-rises in my neighbourhood. I'm fascinated by modern architecture and often photograph interesting buildings. I've always wanted to visit the Burj Khalifa in Dubai.",
+      "answer_cn": "我家附近有不少高层建筑。我对现代建筑很着迷，经常拍摄有趣的建筑。我一直想去参观迪拜的哈利法塔。"
+    },
+    {
+      "id": "p1-12",
+      "part": 1,
+      "category": "Childhood activities",
+      "questions": [
+        "What are your favourite activities?",
+        "What were your favourite activities when you were a child?",
+        "Did you prefer to do activities alone or with a group of people when you were a child?",
+        "Are there any differences between the activities you liked when you were a child and those you like now?"
+      ],
+      "answer_en": "As a child, I loved playing hide and seek with the neighbourhood kids - it was so exciting. Now I prefer more solitary activities like reading and painting. The games children play haven't changed that much over generations.",
+      "answer_cn": "小时候，我喜欢和邻居家的孩子们玩捉迷藏——太刺激了。现在我更喜欢阅读和绘画这样的独处活动。几代人以来，孩子们玩的游戏并没有太大变化。"
+    },
+    {
+      "id": "p1-13",
+      "part": 1,
+      "category": "Views",
+      "questions": [
+        "Do you like taking pictures of different views?",
+        "Do you prefer views in urban areas or rural areas?",
+        "Do you prefer views in your own country or in other countries?",
+        "Have you seen an unforgettable and beautiful view or scenery?"
+      ],
+      "answer_en": "I love capturing scenic views with my camera. I think both urban and rural areas have their unique beauty. The most breathtaking view I've ever seen was the sunrise over the Zhangjiajie mountains.",
+      "answer_cn": "我喜欢用相机捕捉风景。我认为城市和乡村都有各自独特的美。我见过的最令人惊叹的景色是张家界的日出。"
+    },
+    {
+      "id": "p1-14",
+      "part": 1,
+      "category": "Life stages",
+      "questions": [
+        "What did you often do with your friends in your childhood?",
+        "What do you think is the most important at the moment?",
+        "Do you have any plans for the next five years?",
+        "How do people remember each stage of their lives?",
+        "Do you enjoy being the age you are now?",
+        "At what age do you think people are the happiest?"
+      ],
+      "answer_en": "I think childhood is often the happiest stage because life was simpler and more carefree. Now I'm focused on building my career. I believe people remember different life stages through photos, music, and significant events.",
+      "answer_cn": "我认为童年通常是最幸福的阶段，因为生活更简单、更无忧无虑。现在我专注于发展事业。我相信人们通过照片、音乐和重要事件来记住人生的不同阶段。"
+    },
+    {
+      "id": "p1-15",
+      "part": 1,
+      "category": "Plants",
+      "questions": [
+        "Do you keep plants at home?",
+        "What plant did you grow when you were young?",
+        "Do you know anything about growing a plant?",
+        "Do Chinese people send plants as gifts?"
+      ],
+      "answer_en": "Yes, I have several potted plants on my balcony including herbs and some flowering plants. I remember growing sunflowers in my grandmother's garden when I was young - it was fascinating to watch them grow tall.",
+      "answer_cn": "是的，我在阳台上养了几盆植物，包括香草和一些开花植物。我记得小时候在奶奶的花园里种向日葵——看着它们长高真的很神奇。"
+    },
+    {
+      "id": "p1-16",
+      "part": 1,
+      "category": "Public places",
+      "questions": [
+        "Have you ever talked with someone you don't know in public places?",
+        "Do you wear headphones in public places?",
+        "Would you like to see more public places near where you live?",
+        "Do you often go to public places with your friends?"
+      ],
+      "answer_en": "I sometimes chat with strangers at coffee shops or parks when waiting for someone. I always wear headphones on public transport to enjoy my podcasts. I wish there were more community parks in my neighbourhood.",
+      "answer_cn": "有时候在咖啡店或公园等人的时候，我会和陌生人聊天。我在公共交通上总是戴耳机听播客。我希望我家附近有更多的社区公园。"
+    },
+    {
+      "id": "p1-17",
+      "part": 1,
+      "category": "Rules",
+      "questions": [
+        "Are there any rules for students at your school?",
+        "Do you think students would benefit more from more rules?",
+        "Have you ever had a really dedicated teacher?",
+        "Do you prefer to have more or fewer rules at school?",
+        "Have you ever had a really strict teacher?",
+        "Would you like to work as a teacher in a rule-free school?"
+      ],
+      "answer_en": "There are definitely some necessary rules at school like being on time and respecting teachers. I think reasonable rules create a good learning environment. My high school English teacher was incredibly dedicated - she always stayed late to help students.",
+      "answer_cn": "学校确实有一些必要的规则，比如守时和尊敬老师。我认为合理的规则能创造良好的学习环境。我高中的英语老师非常敬业——她总是留到很晚帮助学生。"
+    },
+    {
+      "id": "p1-18",
+      "part": 1,
+      "category": "Shoes",
+      "questions": [
+        "Do you like buying shoes? How often?",
+        "Have you ever bought shoes online?",
+        "How much money do you usually spend on shoes?",
+        "Which do you prefer, fashionable shoes or comfortable shoes?"
+      ],
+      "answer_en": "I'm quite into shoes - I probably buy a new pair every few months. I usually spend around 500-800 yuan on running shoes. I think comfort is more important than fashion, especially for everyday wear.",
+      "answer_cn": "我挺喜欢买鞋的——可能每隔几个月就会买一双新鞋。我通常在跑鞋上花费500-800元。我认为舒适比时尚更重要，尤其是日常穿着。"
+    },
+    {
+      "id": "p1-19",
+      "part": 1,
+      "category": "Doing something well",
+      "questions": [
+        "Do you have an experience when you did something well?",
+        "Do you have an experience when your teacher thought you did a good job?",
+        "Do you often tell your friends when they do something well?"
+      ],
+      "answer_en": "I remember feeling really proud when I won the swimming competition in grade 10. My teacher praised my presentation skills last month which made my day. I always make sure to compliment my friends when they achieve something.",
+      "answer_cn": "我记得在十年级赢得游泳比赛时感到非常自豪。上个月老师表扬了我的演讲技巧，让我很开心。我总是会在朋友取得成就时称赞他们。"
+    },
+    {
+      "id": "p1-20",
+      "part": 1,
+      "category": "Crowded place",
+      "questions": [
+        "Is the city where you live crowded?",
+        "Is there a crowded place near where you live?",
+        "Do you like crowded places?",
+        "Do most people like crowded places?",
+        "When was the last time you were in a crowded place?"
+      ],
+      "answer_en": "Beijing can be extremely crowded, especially during rush hour on the subway. I try to avoid crowded places on weekends. The last time I was in a really crowded place was during Chinese New Year at the temple fair.",
+      "answer_cn": "北京可以非常拥挤，尤其是在地铁高峰时段。我尽量在周末避开拥挤的地方。上一次我在非常拥挤的地方是春节期间在庙会上。"
+    },
+    {
+      "id": "p1-21",
+      "part": 1,
+      "category": "Going out",
+      "questions": [
+        "Do you bring food or snacks with you when going out?",
+        "Do you always take your mobile phone with you when going out?",
+        "Do you often bring cash with you?",
+        "How often do you use cash?"
+      ],
+      "answer_en": "I always take my phone everywhere - it's essential for navigation and payments. I rarely carry cash anymore since mobile payment is so convenient in China. Sometimes I bring small snacks for long journeys.",
+      "answer_cn": "我总是随身携带手机——它对导航和支付至关重要。在中国因为移动支付太方便了，我很少带现金。有时候出远门我会带点小零食。"
+    },
+    {
+      "id": "p1-22",
+      "part": 1,
+      "category": "Staying with old people",
+      "questions": [
+        "Have you ever worked with old people?",
+        "Are you happy to work with people who are older than you?",
+        "What are the benefits of being friends with or working with old people?",
+        "Do you enjoy spending time with old people?"
+      ],
+      "answer_en": "I volunteered at a nursing home last summer and it was a rewarding experience. I think we can learn so much wisdom from elderly people. My grandparents always share fascinating stories from their youth.",
+      "answer_cn": "去年夏天我在养老院做志愿者，那是一段很有意义的经历。我认为我们可以从老年人那里学到很多智慧。我的爷爷奶奶总是分享他们年轻时的有趣故事。"
+    },
+    {
+      "id": "p1-23",
+      "part": 1,
+      "category": "Growing vegetables/fruits",
+      "questions": [
+        "Are you interested in growing vegetables and fruits?",
+        "Is growing vegetables popular in your country?",
+        "Do many people grow vegetables in your city?",
+        "Do you think it's easy to grow vegetables?",
+        "Should schools teach students how to grow vegetables?"
+      ],
+      "answer_en": "I think it's a useful skill though I don't have much experience. In rural China, many families grow their own vegetables. Schools should definitely teach gardening - it's educational and connects us with nature.",
+      "answer_cn": "我认为这是一项有用的技能，虽然我没有太多经验。在中国农村，许多家庭种植自己的蔬菜。学校确实应该教园艺——它既有教育意义，又让我们与大自然联系在一起。"
+    },
+    {
+      "id": "p1-24",
+      "part": 1,
+      "category": "Chatting/Conversation",
+      "questions": [
+        "Do you like chatting with friends?",
+        "What do you usually chat about with friends?",
+        "Do you prefer to chat with a group of people or with only one friend?",
+        "Do you prefer to communicate face-to-face or via social media?",
+        "Do you argue with friends?"
+      ],
+      "answer_en": "I love having deep conversations with close friends about life goals and ideas. I enjoy both group discussions and one-on-one chats for different reasons. Social media is convenient but nothing beats face-to-face conversations.",
+      "answer_cn": "我喜欢和好朋友深入交流人生目标和想法。我出于不同原因喜欢小组讨论和一对一聊天。社交媒体很方便，但没有什么能比得上面对面交流。"
+    },
+    {
+      "id": "p1-25",
+      "part": 1,
+      "category": "Borrowing/lending",
+      "questions": [
+        "Have you borrowed books from others?",
+        "Have you ever borrowed money from others?",
+        "Do you like to lend things to others?",
+        "How do you feel when people don't return things they borrowed from you?",
+        "Do you mind if others borrow money from you?"
+      ],
+      "answer_en": "I borrow books from the library regularly. I'm happy to lend things to friends but I do feel frustrated when they forget to return them. I rarely lend money - I think it's better to just help directly if someone needs financial support.",
+      "answer_cn": "我经常从图书馆借书。我很乐意借东西给朋友，但当他们忘记归还时我确实会感到沮丧。我很少借钱给别人——我觉得如果有人需要经济支持，直接帮助会更好。"
+    },
+    {
+      "id": "p1-26",
+      "part": 1,
+      "category": "Advertisement",
+      "questions": [
+        "Is there an advertisement that made an impression on you when you were a child?",
+        "Do you see a lot of advertising on trains or other transport?",
+        "Do you like advertisements?",
+        "What kind of advertising do you like?",
+        "Do you often see advertisements when you are on your phone or computer?"
+      ],
+      "answer_en": "There was this heartwarming insurance ad about family that always made me cry as a kid. I see advertisements everywhere on the subway and buses. I prefer informative ads that provide useful information rather than pushy sales pitches.",
+      "answer_cn": "有一个关于家庭的温情保险广告，小时候总是让我流泪。我在地铁和公交车上到处看到广告。我更喜欢提供有用信息的知识性广告，而不是强行推销。"
+    },
+    {
+      "id": "p1-27",
+      "part": 1,
+      "category": "Museum",
+      "questions": [
+        "Do you think museums are important?",
+        "Are there many museums in your hometown?",
+        "Do you often visit a museum?",
+        "When was the last time you visited a museum?"
+      ],
+      "answer_en": "I believe museums play a crucial role in preserving culture and history. My hometown has several small museums but I wish there were more. I visited the National Museum in Beijing last year and was amazed by the ancient artifacts.",
+      "answer_cn": "我认为博物馆在保存文化和历史方面起着至关重要的作用。我的家乡有几家小型博物馆，但希望有更多。去年我参观了北京国家博物馆，被古代文物惊呆了。"
+    },
+    {
+      "id": "p1-28",
+      "part": 1,
+      "category": "Having a break",
+      "questions": [
+        "How often do you take a rest or a break?",
+        "What do you usually do when you are resting?",
+        "Do you take a nap when you are taking your rest?",
+        "How do you feel after taking a nap?"
+      ],
+      "answer_en": "I try to take short breaks every couple of hours during work. I usually scroll through my phone or make some tea. I rarely nap but when I do, even 20 minutes makes me feel refreshed and energized.",
+      "answer_cn": "工作的时候我尽量每几个小时休息一下。我通常刷手机或泡杯茶。我很少午睡，但当午睡时，即使20分钟也让我感到精神焕发。"
+    },
+    {
+      "id": "p1-29",
+      "part": 1,
+      "category": "Sharing",
+      "questions": [
+        "Did your parents teach you to share when you were a child?",
+        "What kind of things do you like to share with others?",
+        "What kind of things are not suitable for sharing?",
+        "Do you have anything to share with others recently?",
+        "Who is the first person you would like to share good news with?",
+        "Do you prefer to share news with your friends or your parents?"
+      ],
+      "answer_en": "My parents always emphasized sharing from a young age. I like sharing interesting articles and travel photos with friends. Some things like personal journals or phones are definitely not suitable for sharing. I usually share good news with my mom first.",
+      "answer_cn": "我父母从小就强调分享。我喜欢和朋友分享有趣的文章和旅行照片。有些东西比如个人日记或手机肯定不适合分享。我通常先和妈妈分享好消息。"
+    },
+    {
+      "id": "p1-30",
+      "part": 1,
+      "category": "Taking photos",
+      "questions": [
+        "Do you like to print out your photos or just keep them on your phone or camera?",
+        "Do you like taking photos?",
+        "Do you like taking selfies?",
+        "What is your favourite family photo?",
+        "Do you want to improve your photography skills?"
+      ],
+      "answer_en": "I keep most photos digitally but I do print my favourite ones for my photo wall. I enjoy capturing everyday moments with my phone camera. My favourite family photo is from last Chinese New Year when we were all together. I'd love to learn more professional photography techniques.",
+      "answer_cn": "我大部分照片都保存在电子设备上，但确实会打印一些最喜欢的照片做照片墙。我喜欢用手机记录日常时刻。我最喜欢的家庭照片是去年春节我们团聚时的合影。我很想学习更专业的摄影技术。"
+    },
+    {
+      "id": "p1-31",
+      "part": 1,
+      "category": "Spare time",
+      "questions": [
+        "Do you often have free time?",
+        "What do you usually do in your spare time?",
+        "Which day do you have more free time on, Saturday or Sunday?",
+        "Would you like to have more free time in the future?"
+      ],
+      "answer_en": "My schedule is quite packed during the week but I do get some relaxation time in the evenings. On weekends I like to pursue hobbies and spend time with family. I'd definitely appreciate more free time - maybe when I retire!",
+      "answer_cn": "我平时的日程很满，但晚上确实有一些放松时间。周末我喜欢追求爱好和家人共度时光。我当然希望能拥有更多空闲时间——也许等我退休的时候吧！"
+    },
+    {
+      "id": "p1-32",
+      "part": 1,
+      "category": "Memory",
+      "questions": [
+        "Are you good at memorising things?",
+        "Have you ever forgotten something important?",
+        "What do you need to remember in your daily life?",
+        "How do you remember important things?"
+      ],
+      "answer_en": "I'm not naturally good at memorising - I rely a lot on digital calendars and notes. I've forgotten important deadlines before which was stressful. I try to write everything important down immediately.",
+      "answer_cn": "我记性不太好——我非常依赖数字日历和笔记。我以前忘记过重要的截止日期，那压力很大。我会尽量把重要的事情立即写下来。"
+    },
+    {
+      "id": "p1-33",
+      "part": 1,
+      "category": "Happy things",
+      "questions": [
+        "Is there anything that has made you feel happy lately?",
+        "What made you happy when you were little?",
+        "What do you think will make you feel happy in the future?",
+        "When do you feel happy at work? Why?",
+        "Do you feel happy when buying new things?",
+        "Do you think people are happy when buying new things?"
+      ],
+      "answer_en": "Spending time with friends always makes me happy. As a child, getting ice cream after school was the simplest joy. Shopping does bring temporary happiness but I think genuine connections with people create lasting joy.",
+      "answer_cn": "和朋友在一起总是让我开心。小时候，放学后吃冰淇淋是最简单的快乐。购物确实能带来短暂的快乐，但我认为与人的真诚联系才能创造持久的幸福。"
+    },
+    {
+      "id": "p1-34",
+      "part": 1,
+      "category": "Work or studies",
+      "questions": [
+        "What subjects are you studying?",
+        "Do you like your subject?",
+        "Why did you choose to study that subject?",
+        "Do you think that your subject is popular in your country?",
+        "Do you have any plans for your studies in the next five years?"
+      ],
+      "answer_en": "I'm studying computer science and I genuinely enjoy it. I chose this field because of the promising career prospects and my passion for technology. I plan to continue learning and maybe pursue a master's degree in AI.",
+      "answer_cn": "我学的是计算机科学，我真心喜欢这个专业。我选择这个领域是因为其良好的职业前景和我对科技的热爱。我计划继续学习，也许会攻读人工智能方向的硕士学位。"
+    },
+    {
+      "id": "p1-35",
+      "part": 1,
+      "category": "Home/Accommodation",
+      "questions": [
+        "What kind of house or apartment do you want to live in in the future?",
+        "Are the transport facilities to your home very good?",
+        "Do you prefer living in a house or an apartment?",
+        "Please describe the room you live in."
+      ],
+      "answer_en": "I'd love to live in a spacious apartment with a balcony in the city center. The metro near my home is very convenient - only a 5 minute walk. I live in a small but cozy studio apartment with lots of natural light.",
+      "answer_cn": "我想住在市中心一个带阳台的宽敞公寓里。我家附近的地铁非常方便——步行只要5分钟。我住在一个小但温馨的单间公寓，有很多自然光。"
+    },
+    {
+      "id": "p1-36",
+      "part": 1,
+      "category": "Hometown",
+      "questions": [
+        "Where is your hometown?",
+        "Is that a big city or a small place?",
+        "Please describe your hometown a little.",
+        "How long have you been living there?",
+        "Do you think you will continue living there for a long time?"
+      ],
+      "answer_en": "My hometown is Hangzhou, a beautiful city famous for West Lake. It's a mid-sized city with a perfect balance of modern amenities and natural scenery. I've been living here for most of my life and feel very attached to this place.",
+      "answer_cn": "我的家乡是杭州，一个以西湖闻名的美丽城市。它是一个中等规模的城市，现代设施和自然风光完美平衡。我大部分时间都住在这里，对这个地方非常有感情。"
+    },
+    {
+      "id": "p1-37",
+      "part": 1,
+      "category": "The area you live in",
+      "questions": [
+        "Do you like the area that you live in?",
+        "Where do you like to go in that area?",
+        "Do you know any famous people in your area?",
+        "What are some changes in the area recently?",
+        "Do you know any of your neighbors?"
+      ],
+      "answer_en": "I really like my neighbourhood - it's quiet and has good local shops. There's a nice cafe I go to for working remotely. Our building has a WeChat group where neighbors share useful information. The area has gotten much greener recently with new parks.",
+      "answer_cn": "我真的很喜欢我的社区——安静，有很好的本地商店。有一家很棒的咖啡店我常去远程工作。我们楼有一个微信群，邻居们分享有用信息。最近这个地区绿化更好了，建了新公园。"
+    },
+    {
+      "id": "p1-38",
+      "part": 1,
+      "category": "The city you live in",
+      "questions": [
+        "What city do you live in?",
+        "Do you like this city? Why?",
+        "How long have you lived in this city?",
+        "Are there big changes in this city?",
+        "Are there people of different ages living in this city?"
+      ],
+      "answer_en": "I live in Beijing and I love it here for all the opportunities and culture it offers. I've lived here for about 8 years since starting university. The city has changed a lot - the subway network has expanded significantly and there are more green spaces now.",
+      "answer_cn": "我住在北京，我很喜欢这里，因为这里有更多的机会和文化。我在这里住了大约8年，从上大学开始。这座城市变化很大——地铁网络扩大了很多，现在有更多绿地了。"
+    },
+    {
+      "id": "p1-39",
+      "part": 1,
+      "category": "Day off",
+      "questions": [
+        "When was the last time you had a few days off?",
+        "What do you usually do when you have days off?",
+        "Do you usually spend your days off with your parents or with your friends?",
+        "What would you like to do if you had a day off tomorrow?"
+      ],
+      "answer_en": "I had a long weekend last month for the national holiday. I mostly stayed home and caught up on sleep and my favourite TV series. If I had tomorrow off, I'd probably go hiking with friends outside the city.",
+      "answer_cn": "上个月我有三天假期过国庆。我大部分时间待在家里，补觉和看我最喜欢的电视剧。如果明天放假，我可能会和朋友去城外徒步。"
+    },
+    {
+      "id": "p1-40",
+      "part": 1,
+      "category": "Dreams",
+      "questions": [
+        "Can you remember the dreams you had?",
+        "Do you share your dreams with others?",
+        "Do you think dreams have special meanings?",
+        "Do you want to make your dreams come true?"
+      ],
+      "answer_en": "I rarely remember my dreams but I find them fascinating when I do. I don't necessarily believe they have special meanings but I think they reflect our subconscious thoughts. Of course I want to achieve my dreams - that's what drives me forward.",
+      "answer_cn": "我很少记得自己的梦，但我觉得它们很迷人。我不认为它们一定有特殊含义，但我认为它们反映了我们的潜意识想法。我当然想实现我的梦想——这是我前进的动力。"
+    },
+    {
+      "id": "p2-1",
+      "part": 2,
+      "category": "完美工作",
+      "cue_card": "Describe a perfect job you would like to have in the future.\nYou should say:\n- What it is\n- How you knew it\n- What you need to learn to get this job\n- And explain why you think it is a perfect job for you",
+      "questions_p3": [
+        "What kind of job can be called a 'dream job'?",
+        "What jobs do children want to do when they grow up?",
+        "Do people's ideal jobs change as they grow up?",
+        "What should people consider when choosing jobs?",
+        "Is salary the main reason why people choose a certain job?",
+        "What kind of jobs are the most popular in your country?"
+      ],
+      "answer_en": "My dream job would be to become an AI product designer. I've been fascinated by technology since I was young, and I discovered my passion for design in university. To achieve this goal, I'm currently learning programming, user experience design, and keeping up with the latest AI developments. I believe this is my perfect job because it combines my love for creativity, technology, and problem-solving. The ability to shape how people interact with future technology excites me enormously. I'm particularly drawn to this field because I believe it represents the future of how we interact with technology. The idea of creating products that seamlessly integrate into people's daily lives really appeals to me. Growing up, I was always the kid who took things apart to understand how they worked, and this curiosity has stayed with me into adulthood. I've researched extensively about the required education and skills, and I've started taking online courses in relevant subjects. The combination of creative problem-solving and technical implementation seems incredibly rewarding. I think this job would provide both financial stability and personal satisfaction. What's particularly appealing about this career is the constant innovation and learning required. I thrive in environments where I can continuously grow and develop new skills. The thought of working with cutting-edge technology while making a positive impact on society is incredibly motivating. I can already envision myself leading a team of talented individuals, brainstorming creative solutions to real-world problems.",
+      "answer_cn": "我的理想工作是成为一名AI产品设计师。从小我就对科技着迷，在大学时发现了自己对设计的热情。为了实现这个目标，我目前正在学习编程、用户体验设计，并紧跟最新的AI发展动态。我认为这是最适合我的工作，因为它结合了我对创造力、科技和解决问题的热爱。塑造人们与未来科技互动的方式让我非常兴奋。 我对这个领域特别感兴趣，因为我相信它代表了未来我们与技术互动的方式。创造能够无缝融入人们日常生活的产品这个想法真的让我着迷。从小到大，我一直是那种把东西拆开来了解其工作原理的孩子，这种好奇心一直伴随我到成年。我已经广泛研究了所需的教育和技能，并开始参加相关科目的在线课程。创意解决问题和技术实施的结合似乎令人难以置信地有回报。我认为这份工作将同时提供财务稳定和个人满足感。 这个职业特别吸引人的是需要不断的创新和学习。我在对不断成长和发展新技能的环境中茁壮成长。想着用尖端技术工作同时对社会产生积极影响，这真的令人振奋。我已经能够想象自己和一群有才华的人一起领导团队，集思广益地想出有创意的解决方案解决现实问题。技术挑战和协作工作的结合创造了一个我能真正蓬勃发展的环境。"
+    },
+    {
+      "id": "p2-2",
+      "part": 2,
+      "category": "想见的名人",
+      "cue_card": "Describe a famous person you would like to meet.\nYou should say:\n- Who he/she is\n- How you knew him/her\n- How/where you would like to meet him/her\n- And explain why you would like to meet him/her",
+      "questions_p3": [
+        "What are the advantages and disadvantages of being a famous child?",
+        "What can today's children do to become famous?",
+        "What can children do with their fame?",
+        "Do people become famous because of their talent?",
+        "Is it easy to become famous in your country?",
+        "Do you want to be a famous person?"
+      ],
+      "answer_en": "The famous person I'd love to meet is Elon Musk. I first learned about him through his companies Tesla and SpaceX, which completely revolutionized the electric car and space exploration industries. I would love to meet him at one of his company events or product launches. The reason I want to meet him is that he's not just a businessman but a visionary who dares to tackle humanity's biggest challenges. His willingness to take risks and think boldly inspires me deeply. What draws me to this person is not just their achievements but their philosophy and approach to life. I believe that spending even a brief time with such an influential figure could provide invaluable insights and motivation. Their work has had such a significant impact on millions of lives, and understanding their thought process would be fascinating. I've followed their career for many years and have read extensively about their journey. The opportunity to learn from their experiences would be truly special. Beyond just professional success, I'm interested in understanding how such individuals maintain work-life balance and mental wellbeing. Hearing about their approach to handling pressure, failure, and criticism would be invaluable. I imagine that the most insightful conversations happen when we move beyond surface-level topics to discuss philosophy and life purpose.",
+      "answer_cn": "我想见的名人是埃隆·马斯克。我最初是通过他的公司特斯拉和SpaceX了解到他的，这两家公司彻底改变了电动汽车和太空探索行业。我希望在他的公司活动或产品发布会上见到他。我想见他的原因是，他不仅是一位商人，更是一位敢于解决人类最大挑战的远见者。他愿意冒险和大胆思考的精神深深激励着我。 吸引我的不仅仅是这个人的成就，还有他的人生哲学和生活态度。我相信即使与这样有影响力的人物共度短暂时光，也能提供宝贵的见解和动力。他们的工作对数百万人的生活产生了如此重要的影响，了解他们的思考过程将是令人着迷的。我追随他们的职业生涯多年，广泛阅读了关于他们历程的书籍。向他们学习经验的机会将是真正特别的。 除了职业成就，我还感兴趣的是了解这样的人如何保持工作与生活的平衡和心理健康。听取他们处理压力、失败和批评的方法将是无价的。我想象最深入的对话发生在我们超越表面话题讨论哲学和人生目的时。即使只是几个小时，观察他们的日常生活习惯也能提供我将珍藏几十年的教训。"
+    },
+    {
+      "id": "p2-3",
+      "part": 2,
+      "category": "禁用手机的场合",
+      "cue_card": "Describe an occasion when you were not allowed to use your mobile phone.\nYou should say:\n- When it was\n- Where it was\n- Why you were not allowed to use your mobile phone\n- And explain how you felt about it",
+      "questions_p3": [
+        "How do young and old people use mobile phones differently?",
+        "What positive and negative impact do mobile phones have on friendship?",
+        "Is it a waste of time to take pictures with mobile phones?",
+        "Do you think it is necessary to have laws on the use of mobile phones?",
+        "What are examples of good and poor phone manners?",
+        "How does the internet benefit people?"
+      ],
+      "answer_en": "The most memorable occasion was during my university entrance exam - we weren't allowed to use phones at all. The exam hall was completely silent, and we had to put all electronic devices in a designated area before the test started. Initially, I felt anxious without my phone, but as time passed, I actually found it liberating to be completely focused on one task. It made me realize how dependent we've become on our devices. I believe there are certain situations where putting away our phones is not just appropriate but necessary. For example, when driving, using a phone is not only dangerous but socially unacceptable. Similarly, in important meetings or family gatherings, being fully present without phone distractions shows respect to others. I've personally experienced situations where someone was too focused on their phone during a meaningful conversation, and it really affected the quality of our interaction. Beyond professional settings, I believe our devices often become barriers to genuine human connection. When we're constantly checking notifications, we're not fully present with the people around us. I've personally experienced the difference in quality when I put my phone away during family dinners. The conversations are deeper and more meaningful.",
+      "answer_cn": "最难忘的一次是在我的大学入学考试期间——我们完全不允许使用手机。考场里鸦雀无声，考试开始前我们必须把所有电子设备放在指定区域。最初，没有手机让我感到焦虑，但随着时间推移，我发现自己能够完全专注于一项任务，这让我感到解脱。这让我意识到我们对设备的依赖程度。 我相信有些情况下收起手机不仅是适当的，而且是必要的。例如，开车时使用手机不仅是危险的，也是社会不可接受的。同样，在重要会议或家庭聚会上，完全在场而不被手机分心是对他人的尊重。我亲身经历过在一次有意义的对话中，有人太过专注于手机，这真的影响了我们互动的质量。技术应该丰富我们的生活，而不是在我们和真实体验之间制造障碍。 除了职业环境，我相信我们的设备经常成为真正人类联系的障碍。当我们不断查看通知时，我们并没有与周围的人完全在场。我亲身经历过在家庭聚餐时放下手机后质量的差异。对话更深入、更有意义。这是一个小改变，显著改善了我的人际关系。"
+    },
+    {
+      "id": "p2-4",
+      "part": 2,
+      "category": "给别人建议",
+      "cue_card": "Describe a time when you gave advice to others.\nYou should say:\n- When it was\n- To whom you gave the advice\n- What the advice was\n- And explain why you gave the advice",
+      "questions_p3": [
+        "Should people prepare before giving advice?",
+        "Is it good to ask advice from strangers online?",
+        "What are the personalities of people whose job is to give advice to others?",
+        "What are the problems if you ask too many people for advice?",
+        "Why do some people think it is better to ask for advice from friends than from parents?",
+        "When would old people ask young people for advice?"
+      ],
+      "answer_en": "I remember giving advice to my younger cousin about choosing a university major. He was torn between studying medicine, which his parents wanted, and pursuing game design, which he was passionate about. I advised him to follow his passion because long-term success usually comes from doing what you love. Looking back, I'm glad he took my advice - he's now thriving in the gaming industry and couldn't be happier with his decision. I find myself often in the position of giving advice to friends and family about various life decisions. Whether it's career choices, relationships, or personal development, I try to offer thoughtful perspective based on my own experiences. I remember one particular time when a close friend was struggling with a major life decision and came to me for guidance. We spent hours discussing options and weighing pros and cons. The satisfaction of being able to help someone navigate a difficult situation is really rewarding. Looking back, I realize that the best advice I gave came from genuinely listening rather than jumping to conclusions. Sometimes people don't need solutions - they need someone to validate their feelings and help them think through problems. I've learned that the most helpful thing is often to ask thoughtful questions rather than provide ready-made answers.",
+      "answer_cn": "我记得曾给表弟关于选择大学专业的建议。他当时在医学（他父母希望的）和他热爱的游戏设计之间纠结。我建议他追随自己的热情，因为长期的成功通常来自于做你热爱的事情。回顾过去，我很高兴他听取了我的建议——他现在在游戏行业发展得很好，对自己的决定非常满意。 我经常处于为家人和朋友提供各种人生决定建议的位置。无论是职业选择、人际关系还是个人发展，我都试图根据我自己的经验提供深思熟虑的观点。我记得有一次，一个亲密的朋友在为一个重大人生决定挣扎时来找我寻求指导。我们花了几个小时讨论各种选择和权衡利弊。能够帮助某人度过困难局面带来的满足感真的很值得。我相信给予好的建议需要同理心和诚实。 回顾过去，我意识到我给出的最好的建议来自真正的倾听而不是急于下结论。有时候人们不需要解决方案——他们需要有人认可他们的感受，帮助他们思考问题。我学到最有用的事情往往是提出深思熟虑的问题，而不是提供现成的答案。"
+    },
+    {
+      "id": "p2-5",
+      "part": 2,
+      "category": "想拥有的科技产品",
+      "cue_card": "Describe a piece of technology (not a phone) that you would like to own.\nYou should say:\n- What it is\n- How much it costs\n- How you knew it\n- And explain why you would like to own it",
+      "questions_p3": [
+        "What are the differences between the technology of the past and that of today?",
+        "What technology do young people like to use?",
+        "What are the differences between online and face-to-face communication?",
+        "Do you think technology has changed the way people communicate?",
+        "What negative effects does technology have on people's relationships?",
+        "What are the differences between making friends in real life and online?"
+      ],
+      "answer_en": "The technology I'd love to own is a VR headset, specifically the latest Meta Quest or Apple Vision Pro. They cost around 3,000 to 40,000 yuan depending on the model. I first became interested in VR when I tried one at a technology exhibition - the immersive experience completely blew my mind. I think it would be amazing for gaming, virtual travel, and even attending remote meetings in a more engaging way. The technology I find myself wanting most these days is actually quite practical - I'd love to have a sophisticated smart home system. The idea of being able to control lighting, temperature, security, and appliances with voice commands or phone apps really appeals to my sense of efficiency. I've done extensive research on what's available and what's coming soon, and the developments in AI integration are particularly exciting. I think this technology would significantly improve my daily comfort. Beyond just convenience, I think smart home technology represents a shift in how we interact with our living spaces. The integration of AI assistants, automated systems, and energy management could significantly reduce our environmental footprint. I see this as the future of sustainable living, where technology and environmental responsibility go hand in hand.",
+      "answer_cn": "我想要的科技产品是VR头显，特别是最新的Meta Quest或Apple Vision Pro。根据型号不同，价格在3000到40000元之间。我第一次对VR产生兴趣是在科技展览上体验过它——沉浸式的体验彻底震撼了我。我认为它对于游戏、虚拟旅游，甚至以更有参与感的方式参加远程会议都很棒。 这些天我最想要的技术实际上是相当实用的——我想要一个复杂的智能家居系统。能够用语音命令或手机应用控制灯光、温度、安保和电器的想法真的符合我对效率的追求。我已经对现有和即将推出的技术进行了广泛研究，人工智能集成的发展尤其令人兴奋。我认为这项技术将显著提高我的日常舒适度。 除了便利，我认为智能家居技术代表了我们与生活空间互动方式的转变。人工智能助手、自动化系统和能源管理的整合可以显著减少我们的环境足迹。我认为这是可持续生活的未来，技术进步和环保责任并行不悖。"
+    },
+    {
+      "id": "p2-6",
+      "part": 2,
+      "category": "擅长做计划的人",
+      "cue_card": "Describe a person who makes plans a lot and is good at planning.\nYou should say:\n- Who he/she is\n- How you knew him/her\n- What plans he/she makes\n- And explain how you feel about this person",
+      "questions_p3": [
+        "Do you think it's important to plan ahead?",
+        "What activities do we need to plan ahead?",
+        "Do you think children should plan their future careers?",
+        "Should children ask their teachers or parents for advice when making plans?",
+        "Is making study plans popular among young people?",
+        "Do you think choosing a college major is closely related to a person's future career?"
+      ],
+      "answer_en": "The most organized person I know is my mother. She's always making detailed to-do lists and schedules for everything - from weekly meal plans to annual family vacations. She uses various apps to track our schedules and sends gentle reminders. Her planning skills have taught me that being organized reduces stress and increases productivity. I've learned a lot from her approach to time management. The most organized planner I know is actually my mother, and watching her approach to life has really influenced my own habits. She maintains detailed calendars, meal plans, and budget spreadsheets that she updates religiously every week. What amazes me is how she manages to balance work, family, and personal time while staying on top of everything. I've learned so much from observing her systems and have adopted many of her methods in my own life. Her influence on my life extends beyond just organizational skills. Watching her handle unexpected challenges with grace and preparation has taught me that being ready for anything is a form of self-care. When we're organized and prepared, we reduce anxiety and create mental space for creativity and enjoyment.",
+      "answer_cn": "我认识的最有条理的人是我的妈妈。她总是在做详细的待办事项清单和日程安排——从每周的膳食计划到年度家庭度假。她使用各种应用来跟踪我们的日程，并发送温柔的提醒。她的计划能力教会我，有条理可以减少压力并提高效率。我从她身上学到了很多时间管理的方法。 我认识的最有条理的人实际上是我的母亲，观察她的人生态度真的影响了我的习惯。她保持着详细的日历、膳食计划和预算电子表格，每周虔诚地更新。让我惊叹的是她如何在处理工作和家庭的同时仍能掌控一切。我从观察她的系统中学习了很多，并在我自己的生活中采用了她的许多方法。有条理确实帮助我减少了压力并完成了比我原本能够完成的更多事情。 她对我生活的影响远远超出了组织技能。观察她以优雅和准备的态度处理意外挑战，教会了我为任何事情做好准备是一种自我照顾。当我们有条理和准备充分时，我们就减少了焦虑，为创造力和享受创造了精神空间。"
+    },
+    {
+      "id": "p2-7",
+      "part": 2,
+      "category": "喜欢画画的孩子",
+      "cue_card": "Describe a child who loves drawing/painting.\nYou should say:\n- Who he/she is\n- How/when you knew him/her\n- How often he/she draws/paints\n- And explain why you think he/she loves drawing/painting",
+      "questions_p3": [
+        "What is the right age for a child to learn drawing?",
+        "Why do most children draw more often than adults do?",
+        "Why do some people visit galleries or museums instead of viewing artworks online?",
+        "Do you think galleries and museums should be free of charge?",
+        "How do artworks inspire people?",
+        "What are the differences between reading a book and visiting a museum?"
+      ],
+      "answer_en": "My neighbour's daughter Emma is incredibly passionate about drawing. I've known her since she was just five years old - she would spend hours sketching characters from her imagination. Now at eight, she draws every day after school and has already filled several sketchbooks. I think she loves drawing because it's her way of expressing emotions and creativity that she can't yet put into words. Her parents encourage her by providing various art supplies. My neighbour's child is incredibly talented at drawing, and watching her create art is truly remarkable. At only eight years old, she can produce drawings with incredible detail and imagination. Her parents have nurtured this talent by providing her with various art supplies and enrolling her in art classes. I often wonder what kind of artist she might become if she continues developing this skill. The way children express themselves through art is so pure and unselfconscious. I believe nurturing creativity in children is one of the most important gifts we can give. In a world increasingly dominated by standardized testing and routine tasks, the ability to think creatively is what will set the next generation apart. Watching this child's imagination come alive through her art reminds me of the creative potential we all have.",
+      "answer_cn": "我邻居的女儿艾玛对绘画充满热情。我从她五岁起就认识她了——她会花几个小时画她想象中的角色。现在八岁的她每天放学后都画画，已经画满了好几本素描本。我认为她喜欢画画是因为这是她表达情感和创造力的一种方式，这些她还无法用语言表达。她的父母通过提供各种美术用品来鼓励她。 我邻居的孩子在绘画方面非常有天赋，看她创作艺术真是非凡的。只有八岁的她能够创作出具有令人难以置信的细节和想象力的画作。她的父母通过为她提供各种美术用品和为她报名美术课程来培养这种才能。我经常想知道如果她继续发展这项技能，她可能成为什么样的艺术家。孩子们通过艺术表达自己的方式是如此纯粹和不自我意识。 我相信培养孩子的创造力是我们能给他们的最重要的礼物之一。在一个日益被标准化考试和常规任务主导的世界里，思考创造力的能力将使下一代与众不同。看着这个孩子通过她的艺术让想象力活跃起来，提醒我我们所有人都有创造力潜力。"
+    },
+    {
+      "id": "p2-8",
+      "part": 2,
+      "category": "App/程序",
+      "cue_card": "Describe a program or app on your computer or phone.\nYou should say:\n- What it is\n- How often you use it\n- When/how you use it\n- When/how you found it\n- And explain how you feel about it",
+      "questions_p3": [
+        "What are the differences between old and young people when using apps?",
+        "Why do some people not like using apps?",
+        "What apps are popular in your country? Why?",
+        "Should parents limit their children's use of computer programs and computer games?",
+        "Do you think young people are more and more reliant on these programs?",
+        "What do you think about some countries banning children from using social media?"
+      ],
+      "answer_en": "The app I use most frequently is Notion - it's an all-in-one workspace for note-taking, project management, and collaboration. I discovered it through a productivity YouTuber about two years ago and now use it daily for work notes, personal journaling, and planning. What I love most about it is its flexibility - I can customize it to fit my exact needs. It's significantly improved my organization and productivity. The app I find most useful in my daily life is actually a meditation and mindfulness application. In our increasingly hectic world, having a tool to help center myself and manage stress has been transformative. I use it every morning for about ten minutes, and the consistency has really helped me build a healthier mental routine. The app offers various guided meditations, breathing exercises, and sleep stories. What I appreciate most is how it has helped me become more aware of my thoughts. The mindfulness app has genuinely transformed my approach to stress. Rather than reacting to stressful situations with anxiety, I've learned to observe my reactions with distance and compassion. This has improved not just my mental health but my relationships and professional performance. The investment in such an app is genuinely priceless.",
+      "answer_cn": "我最频繁使用的应用是Notion——这是一个多合一的工作空间，用于笔记、项目管理和协作。我大约两年前通过一个效率类YouTuber发现它的，现在每天都用它来做工作笔记、个人日记和规划。我最喜欢它的灵活性——我可以根据我的确切需求进行定制。它显著提高了我的条理性和效率。 我日常生活中最有用的应用实际上是一个冥想和正念应用。在这个日益繁忙的世界里，拥有一个帮助我集中注意力和管理压力的工具确实是变革性的。我每天早上用它大约十分钟，持续性确实帮助我建立了更健康的心灵习惯。这个应用提供各种引导冥想、呼吸练习和睡眠故事。我最感激的是它帮助我变得更加意识到全天的想法和情绪。 这个正念应用真正改变了我应对压力的方式。我学会了用距离和同情来观察我的反应，而不是用焦虑来反应。这不仅改善了我的心理健康，也改善了我的人际关系和职业表现。这类应用的投资真的是无价的。"
+    },
+    {
+      "id": "p2-9",
+      "part": 2,
+      "category": "微笑的场合",
+      "cue_card": "Describe an occasion when many people were smiling.\nYou should say:\n- When it happened\n- Who you were with\n- What happened\n- And explain why most people were smiling",
+      "questions_p3": [
+        "Do you think people who like to smile are more friendly?",
+        "Why do most people smile in photographs?",
+        "Do women smile more than men? Why?",
+        "Do people smile more when they are younger or older?",
+        "Is smiling important in your culture?",
+        "Are there any occasions when people need to pretend to smile?"
+      ],
+      "answer_en": "The most memorable smiling occasion was at my best friend's wedding reception. When the groom surprised everyone by performing a heartfelt song for his bride, the entire room burst into huge smiles - you could feel the joy spreading like wildfire. The happy couple shared their first dance, and seeing all the guests joining in celebrating their love made everyone beam with happiness. That atmosphere of shared happiness was truly infectious. There are certain moments when smiling comes naturally and feels completely involuntary. One such situation for me is when I'm watching funny videos or comedies with friends - the shared laughter creates such a positive atmosphere. Another instance is when I receive good news about someone I care about. Interestingly, I also find myself smiling when I'm alone and reminiscing about happy memories. Smiling genuinely affects our mood, making us feel more positive. The social aspect of shared laughter cannot be overstated. In our busy lives, finding moments of genuine joy with others helps build lasting bonds. I've noticed that people who laugh easily and often tend to have more friends and stronger relationships. It's a simple but powerful way to enrich our social lives.",
+      "answer_cn": "最难忘的微笑场合是我最好朋友的婚宴。当新郎出人意料地为新娘献上一首深情的歌曲时，整个房间的人都绽放出灿烂的笑容——你能感受到快乐像野火一样蔓延。新婚夫妇跳了他们的第一支舞，看到所有宾客都加入庆祝他们的爱情，让每个人都洋溢着幸福的笑容。那种共同快乐的氛围真的很有感染力。 有某些时刻微笑会自然而来，感觉完全不由自主。对我来说这样的情况是和朋友一起看有趣的视频或喜剧时——共同的笑声创造了如此积极的氛围。另一个情况是当我收到我关心的人的好消息时。有趣的是，当我自己回忆快乐回忆时也会微笑。真诚的微笑确实会影响我们的情绪，即使我们从强迫它开始也会让我们感觉更积极。 共同笑声的社交方面怎么强调都不为过。在我们繁忙的生活中，与他人找到真诚快乐的时刻有助于建立持久的纽带。我注意到容易笑的人往往有更多朋友和更强的人际关系。这是一个简单但强大的方式，丰富我们的社交生活。"
+    },
+    {
+      "id": "p2-10",
+      "part": 2,
+      "category": "为家人骄傲",
+      "cue_card": "Describe a time when you felt proud of a family member.\nYou should say:\n- When it happened\n- Who the person is\n- What the person did\n- And explain why you felt proud of him/her",
+      "questions_p3": [
+        "When would parents feel proud of their children?",
+        "Should parents reward children? Why and how?",
+        "Is it good to reward children too often? Why?",
+        "On what occasions would adults be proud of themselves?",
+        "Do rewards help a child become better?",
+        "What do you think about children working hard just for grades?"
+      ],
+      "answer_en": "I felt incredibly proud when my younger brother graduated from university with first-class honours. He had overcome significant challenges during his studies, including a serious illness that kept him hospitalized for three months. Despite this setback, he worked incredibly hard to catch up and ultimately achieved outstanding results. His determination and resilience inspired everyone in our family. Watching him receive his degree was an emotional moment. I feel incredibly proud of my older sister, who recently completed her PhD in biomedical engineering. The dedication and hard work she demonstrated throughout her research journey is truly inspiring. She spent five years working on breakthrough cancer detection technology, often sacrificing weekends and holidays for her work. What makes me most proud is not just her academic achievement but how she remained humble and focused throughout. Her success has reminded me that persistence can lead to remarkable accomplishments. Her achievement has inspired me to pursue my own ambitious goals without fear of failure. If she could overcome such significant challenges, surely I can push through my own obstacles. The pride I feel in her accomplishments is matched only by the motivation they give me to pursue my own dreams.",
+      "answer_cn": "当我的弟弟以一等荣誉毕业时，我感到非常自豪。他在学业中克服了重大挑战，包括一场让他住院三个月的重病。尽管遭遇挫折，他付出了令人难以置信的努力来赶上进度，最终取得了优异的成绩。他的决心和韧性激励了我们全家。看着他在毕业典礼上接过学位证书是一个令人动容的时刻。 我为我的姐姐感到令人难以置信地骄傲，她最近完成了生物医学工程的博士学位。她在整个研究过程中表现出的奉献和努力真正令人鼓舞。她花了五年时间研究突破性癌症检测技术，经常牺牲周末和假期进行工作。最让我骄傲的不仅是她的学术成就，还有她整个过程中保持的谦逊和专注。她的成功提醒我，毅力和热情可以带来非凡的成就。 她的成就激励我追求自己的雄心勃勃的目标而不畏失败。如果她能克服如此巨大的挑战，我当然也能克服自己的障碍。我为她成就感到的自豪与我从她的成功中获得追求自己梦想的动力相匹配。"
+    },
+    {
+      "id": "p2-11",
+      "part": 2,
+      "category": "对家庭重要的东西",
+      "cue_card": "Describe something important that has been kept in your family for a long time.\nYou should say:\n- What it is\n- When your family had it\n- How your family got it\n- And explain why it is important to your family",
+      "questions_p3": [
+        "What things do families keep for a long time?",
+        "What's the difference between things valued by people in the past and today?",
+        "What kinds of things are kept in museums?",
+        "What's the influence of technology on museums?",
+        "What are the benefits of technology for learning history?",
+        "Why do people visit museums?"
+      ],
+      "answer_en": "The most treasured item in our family is an antique wooden chest that has been passed down through four generations. It was originally brought from Fujian Province by my great-grandfather when he migrated. The chest contains old photographs, letters, and family heirlooms. What's special about it is that it represents our family's roots and journey - each generation has added something meaningful to it. For me, opening this chest is like connecting with my ancestors. The item that holds the most significance for our family is actually an old sewing machine that belonged to my grandmother. It's a simple mechanical Singer machine from the 1960s that still works perfectly. My grandmother used it to make clothes for my mother and later for my sister and me when we were children. Now it sits in our living room as both a functional appliance and a cherished family heirloom. Whenever I see it, I'm reminded of my grandmother's creativity. This heirloom reminds us that we're part of something larger than ourselves - a lineage stretching back through generations. In our modern world of fast fashion and disposable goods, having such a meaningful connection to the past is increasingly rare and valuable. It grounds us in our identity and heritage.",
+      "answer_cn": "我们家族最珍贵的物品是一个传了四代人的古董木箱。它最初是我的曾祖父从福建省迁移时带来的。箱子里装着老照片、信件和传家宝。它的特别之处在于它代表了家族的根源和旅程——每一代人都往里面添加了一些有意义的东西。对我来说，打开这个箱子就像与祖先建立联系。 对我们的家庭最重要的物品实际上是我祖母留下的一台旧缝纫机。这是一台1960年代的简单机械Singer机器，至今仍能完美运作。我的祖母用它为我母亲做衣服，后来为我们姐妹做衣服。现在它放在我们的客厅里，既是功能性家电，也是珍贵的传家宝。每当我看到它，我都会想起我祖母的创造力。 这个传家宝提醒我们，我们是比自己更伟大的东西的一部分——一个追溯到几代人的血统。在我们充斥着快时尚和一次性商品的世界里，与过去有这样有意义的联系越来越稀有和珍贵。它使我们在身份和遗产方面扎根。"
+    },
+    {
+      "id": "p2-12",
+      "part": 2,
+      "category": "自行车/摩托车/汽车旅行",
+      "cue_card": "Describe a bicycle/motorcycle/car trip you would like to go.\nYou should say:\n- Who you would like to go with\n- Where you would like to go\n- When you would like to go\n- And explain why you would like to go by bicycle/motorcycle/car",
+      "questions_p3": [
+        "Which form of vehicle is more popular in your country, bikes, cars or motorcycles?",
+        "Do you think air pollution comes mostly from mobile vehicles?",
+        "Do you think people need to change the way of transportation drastically to protect the environment?",
+        "How are the transportation systems in urban areas and rural areas different?",
+        "Why do more people own and drive private vehicles now?",
+        "What do you think of the future of electric cars?"
+      ],
+      "answer_en": "The trip I'd love to take is a self-driving tour along the California Pacific Coast Highway in the United States. I want to go with my best friend because we've always dreamed of this adventure together. We're planning to rent a convertible and drive from San Francisco to Los Angeles, stopping at scenic spots like Big Sur and Santa Barbara. The freedom and flexibility of a road trip appeals to me enormously - there's something magical about discovering hidden gems along the way. One of the most memorable trips I've ever taken was a road trip with my college friends along the coast. We rented a car and drove from our city to a beach destination about five hours away. What made it special was not just the beautiful scenery but the conversations and music we shared along the way. We stopped at several small towns, tried local foods, and took countless photos. That trip strengthened our friendship and created memories I'll treasure forever. That journey taught me that sometimes the most memorable experiences come from unexpected detours and challenges. We had a minor car trouble along the way, but the adventure of fixing it together became a highlight. The destination was wonderful, but the journey there created the strongest memories.",
+      "answer_cn": "我想去的一次旅行是沿着美国加州太平洋海岸公路自驾游。我想和我最好的朋友一起去，因为这是我们一直梦想的冒险。我们计划租一辆敞篷车从旧金山开车到洛杉矶，在大苏尔和圣巴巴拉等风景优美的地方停留。公路旅行的自由和灵活性非常吸引我——沿途发现隐藏的美景有一种神奇的魅力。 我记忆最深刻的旅行之一是和大学朋友沿着海岸的公路旅行。我们租了一辆车，从我们的城市开车到大约五小时车程的海滩目的地。让这次旅行特别的不仅是美丽的风景，还有我们一路分享的对话和音乐。我们在几个小镇停下来，尝试当地美食，拍了无数照片。那次旅行加强了我们的友谊，创造了，我将永远珍惜的回忆。 那次旅行教会我，有时候最难忘的经历来自意想不到的偏离和挑战。我们一路上遇到了小汽车故障，但一起修理的冒险成了亮点。目的地很棒，但旅途创造了最强烈的回忆。"
+    },
+    {
+      "id": "p2-13",
+      "part": 2,
+      "category": "机智解决问题的人",
+      "cue_card": "Describe a person who solved a problem in a smart way.\nYou should say:\n- Who this person is\n- What the problem was\n- How he/she solved it\n- And explain why you think he/she did it in a smart way",
+      "questions_p3": [
+        "Do you think children are born smart or they learn to become smart?",
+        "How do children become smart at school?",
+        "Why are some people well-rounded and others only good at one thing?",
+        "Why does modern society need talents of all kinds?",
+        "Do you think smart children are happier than other children?",
+        "Is it important for schools to identify and develop each student's talents?"
+      ],
+      "answer_en": "The smartest problem-solver I know is my college roommate, who came up with an innovative solution during our startup project. We were struggling with limited budget and couldn't afford expensive marketing. Instead of panicking, she suggested leveraging social media influencers - we reached out to micro-influencers and offered them free products in exchange for reviews. This creative approach saved us thousands of yuan while achieving better results than traditional marketing. Her ability to think outside the box taught me that constraints can breed innovation. The person I admire most for their quick thinking is actually my best friend from university. One time, we were traveling abroad and our accommodation fell through at midnight due to a booking system error. Instead of panicking, my friend calmly searched for alternatives, called the hostel she found, and negotiated a better price while I was still trying to figure out what happened. Her ability to stay cool under pressure and find solutions in impossible situations really taught me a lot about resilience. She demonstrated that intelligence isn't just about academic achievement or credentials - it's about adaptability and resourcefulness. In an increasingly uncertain world, these skills are more valuable than any specific knowledge. Her example has made me more confident in my own ability to handle whatever challenges arise.",
+      "answer_cn": "我认识的最聪明的问题解决者是我的大学室友，她在我们的创业项目中提出了一个创新的解决方案。我们在预算上遇到困难，负担不起昂贵的营销费用。她没有惊慌，而是建议利用社交媒体网红——我们联系了小网红，提供免费产品换取评价。这种创造性的方法为我们节省了数千元，同时取得了比传统营销更好的效果。她跳出框框思考的能力让我明白，约束可以催生创新。 我最钦佩其快速思考能力的人实际上是我大学时最好的朋友。有一次，我们在国外旅行，由于预订系统错误，我们的住宿在午夜泡汤了。我的朋友没有惊慌，而是冷静地搜索替代方案，给她找到的旅舍打电话，当我还在弄清楚发生了什么时谈判到了更好的价格。她在不可能的情况下保持冷静并找到解决方案的能力真的教会了我很多关于韧性的东西。 她证明了智力不仅仅与学术成就或证书有关——而在于适应性和应变能力。在一个日益不确定的世界里，这些技能比任何具体知识都更有价值。她的例子让我对自己的应对挑战能力更有信心。"
+    },
+    {
+      "id": "p2-14",
+      "part": 2,
+      "category": "朋友自学",
+      "cue_card": "Describe one of your friends who learned something without a teacher.\nYou should say:\n- Who he/she is\n- What he/she learned\n- Why he/she learned this\n- And explain whether it would be easier to learn from a teacher",
+      "questions_p3": [
+        "Is it necessary to keep learning after graduating from school?",
+        "Should teachers make learning in their classes fun?",
+        "Do you think there are too many subjects for students to learn?",
+        "Is it better to focus on a few subjects or to learn many subjects?",
+        "Do you think enterprises should provide training for their employees?",
+        "Do you think it is good for older adults to continue learning?"
+      ],
+      "answer_en": "My friend Jason learned video editing completely on his own through online tutorials and practice. He was fascinated by filmmaking but couldn't afford professional courses, so he spent months watching YouTube tutorials and experimenting with different software. What impressed me most was his dedication - he'd stay up until 2 AM perfecting his skills. Now he's become so good that he does freelance video work for companies. I think self-learning is absolutely possible with modern technology, though having a teacher can accelerate the learning curve. My friend Michael is someone who constantly impresses me with his self-directed learning. Despite having a full-time job, he somehow finds time to teach himself new skills - he's learned programming, guitar, and is currently learning Japanese, all through online courses and practice. What strikes me most is his discipline and genuine curiosity about the world. He's not doing it for certificates or degrees, but purely for the joy of learning itself. His dedication makes me want to be more proactive in my own learning journey. His approach to learning has challenged my assumptions about education and personal growth. Traditional schooling isn't the only path to acquiring knowledge and skills. His success proves that with enough passion and discipline, anyone can teach themselves almost anything. He's living proof of the principle of lifelong learning.",
+      "answer_cn": "我的朋友杰森完全是通过网络教程和实践自学视频编辑的。他对电影制作很着迷，但负担不起专业课程，所以他花了好几个月看YouTube教程并尝试不同的软件。最让我印象深刻的是他的奉献精神——他会熬夜到凌晨2点来完善他的技能。现在他已经非常出色，可以为企业做自由职业视频工作。我认为通过现代技术完全有可能自学，不过有老师可以加速学习曲线。 我的朋友Michael不断以他的自学能力给我留下深刻印象。尽管有一份全职工作，他以某种方式找到了时间来教授自己新技能——他学习了编程、吉他，目前正在学习日语，全部是通过在线课程和练习。最让我印象深刻的是他的纪律性和对世界真正的好奇心。他不是为了证书或学位而做这些，而是纯粹为了学习的乐趣。他的奉献精神让我想要在自己的学习旅程中更加积极主动。 他的学习方法挑战了我对教育和个人成长的假设。传统学校不是获取知识和技能的唯一途径。有足够的热情和纪律，任何人都可以自学任何东西。他是终身学习原则的活生生证明。"
+    },
+    {
+      "id": "p2-15",
+      "part": 2,
+      "category": "不享受的音乐活动",
+      "cue_card": "Describe an event you attended in which you didn't enjoy the music played.\nYou should say:\n- What it was\n- Who you went with\n- Why you decided to go there\n- And explain why you didn't enjoy it",
+      "questions_p3": [
+        "What kinds of music events do people like today?",
+        "Do you think children should receive some musical education?",
+        "What are the differences between old and young people's music preferences?",
+        "What kinds of music events are there in your country?",
+        "Why do many people like listening to music while doing sports?",
+        "What are the differences between listening to music at home and at a live concert?"
+      ],
+      "answer_en": "I attended an EDM festival last summer that I didn't enjoy at all. My colleagues invited me and I thought it would be fun to try something different. However, the extremely loud electronic music with no melody gave me a headache within an hour. The environment was chaotic and overcrowded, making it impossible to relax or enjoy myself. I stayed for about two hours before quietly leaving. It taught me that not every popular thing suits my taste. Actually, the music activity I find least enjoyable is attending extremely loud concerts. While I appreciate live music, the volume at many rock or electronic music concerts is often so high that it becomes physically uncomfortable rather than enjoyable. I've been to a few concerts where the sound was so loud that I had to cover my ears during certain songs. After these experiences, I've come to appreciate smaller, more intimate venues where you can actually hear the musicians play without risking your hearing. After reflecting on this, I realize that my discomfort at loud concerts isn't about the music itself but about the environment. With better sound engineering and venue design, I think these events could be enjoyable without damaging our hearing. Until then, I'll stick to lower-volume musical experiences.",
+      "answer_cn": "去年夏天我参加了一个电子音乐节，一点都不喜欢。我的同事邀请了我，我想尝试一些不同的东西。然而，极度嘈杂的电子音乐没有旋律，让我在一个小时内就头疼了。环境混乱拥挤，让人无法放松或享受。我待了大约两个小时就悄悄离开了。这让我明白，不是所有流行的东西都适合我的口味。 实际上，我最不喜欢的音乐活动是参加极其吵闹的音乐会。虽然我喜欢现场音乐，但许多摇滚或电子音乐会的音量常常太高，以至于变得身体上不舒服而非愉快。我参加过几场音乐会，声音大到我不得不在某些歌曲时捂住耳朵。在这些经历之后，我开始欣赏更小型的、更私密的场所，在那里你可以真正听到音乐家演奏而不必冒听力受损的风险。 反思之后，我意识到我对嘈杂音乐会的反感不是关于音乐本身，而是关于环境。有了更好的音响工程和场馆设计，我认为这些活动可以在不损害听力的情况下变得愉快。在那之前，我会坚持较低音量的音乐体验。"
+    },
+    {
+      "id": "p2-16",
+      "part": 2,
+      "category": "近期观影",
+      "cue_card": "Describe a movie you watched and enjoyed recently.\nYou should say:\n- When and where you watched it\n- Who you watched it with\n- What it was about\n- And explain why you watched this movie",
+      "questions_p3": [
+        "What kinds of movies do you think are successful in your country?",
+        "What are the factors that make a successful movie?",
+        "Do Chinese people prefer to watch domestic movies or foreign movies?",
+        "Do you think only well-known directors can create the best movies?",
+        "Do you think successful movies should have well-known actors in leading roles?",
+        "Why do people prefer to watch movies in the cinema?"
+      ],
+      "answer_en": "The movie I watched recently and thoroughly enjoyed was 'YOLO', a Chinese drama film about second chances in life. I watched it with my parents at a cinema near our home last month. The film tells the story of a middle-aged woman who rediscovers her passion for dancing and decides to pursue her dreams despite societal expectations. What moved me most was its message about never giving up on yourself. The performances were heartfelt and the soundtrack was beautiful. The most recent film I watched that really left an impression on me was a Chinese drama about generational differences in a family business. The movie beautifully portrayed how traditional values sometimes clash with modern business practices, and how understanding and compromise can bridge these gaps. What struck me was the authenticity of the characters and the nuanced portrayal of complex family relationships. The cinematography was also stunning, with scenes that lingered long after the film ended. The film stayed with me for days afterward, prompting deep conversations with friends about our own family dynamics. Art has this incredible ability to hold a mirror up to our lives and help us see things from new perspectives. I left the theater feeling inspired to strengthen my own family relationships.",
+      "answer_cn": "我最近看的一部电影是《热辣滚烫》，这是一部关于人生第二次机会的中国剧情片。上个月我和父母在家附近的电影院看了这部电影。影片讲述了一个中年女性重新发现对舞蹈的热情，并决定不顾社会期望追求梦想的故事。最让我感动的是它传达的永不言弃的信息。演员们的表演真挚感人，配乐也很优美。 我最近观看的留下深刻印象的电影是一部中国剧情片，讲述了一个家族企业中的代际差异。这部电影精美地描绘了传统价值观如何与现代商业实践发生冲突，以及理解和妥协如何弥合这些鸿沟。让我印象深刻的是角色的真实感和对复杂家庭关系的细致刻画。摄影也很出色，画面在电影结束后久久留在脑海中。 那部电影在我脑海中停留了数天，引发了与朋友关于我们自己家庭关系的深入对话。艺术有这种难以置信的能力，反映我们的生活，帮助我们从新的角度看待事物。离开电影院时，我感到被激励去加强我自己的家庭关系。"
+    },
+    {
+      "id": "p2-17",
+      "part": 2,
+      "category": "有趣的建筑",
+      "cue_card": "Describe an interesting building.\nYou should say:\n- Where it is\n- What it looks like\n- What function it has\n- And explain why you think it is interesting",
+      "questions_p3": [
+        "What types of buildings are popular in your country?",
+        "Is it worth spending a lot of money on the exterior appearance of a building?",
+        "Is it more important for a building to look good on the outside or on the inside?",
+        "Why do people like to visit historical sites?",
+        "Do you think it's reasonable to charge an entry fee for visiting interesting buildings?",
+        "Is it better to live in a new building or an old one?"
+      ],
+      "answer_en": "The most interesting building I've ever visited is the CCTV Headquarters in Beijing. Its distinctive shape resembles a giant loop or simplified building blocks, making it unlike any conventional skyscraper. What makes it fascinating is how the two towers lean towards each other and connect at the top, creating an umbrella-like silhouette. It represents modern architectural innovation and has become an iconic symbol of Beijing's urban landscape. There's a building in my city that never fails to catch people's attention - it's a museum designed to look like a giant flying saucer that landed on the waterfront. I first saw it as a child and thought it looked like something from another planet, which was exactly the effect the architects were going for. The building houses various art exhibitions and has become a symbol of our city's embrace of modern architecture. Walking around it, you can appreciate how different angles reveal different shapes. This building has become an iconic symbol of our city's embrace of modernity while respecting tradition. It shows that innovation doesn't have to mean abandoning our heritage. Instead, the most brilliant designs often find ways to honor the past while boldly stepping into the future.",
+      "answer_cn": "我去过的最有趣的建筑是北京的央视总部大楼。它独特的形状像一个巨大的环形或简化的建筑积木 unlike任何传统的摩天大楼。最吸引人的是两座塔楼如何相互倾斜并在顶部连接，创造出伞状的轮廓。它代表了现代建筑创新，成为北京城市景观的标志性符号。 在我的城市有一座总是引人注目的建筑——它是一座设计成看起来像降落在滨水区的巨大飞碟的博物馆。我第一次看到它还是个孩子时，认为它看起来像来自另一个星球的东西，这正是建筑师们想要的效果。这座建筑容纳了各种艺术展览，已成为我们城市拥抱现代建筑的象征。围绕着它走，你可以看到不同角度如何揭示不同形状。 这座建筑已经成为我们城市拥抱现代性同时尊重传统的标志性符号。它表明创新不必抛弃我们的遗产。最出色的设计往往找到在尊重过去的同时大胆迈向未来的方法。"
+    },
+    {
+      "id": "p2-18",
+      "part": 2,
+      "category": "发挥想象力",
+      "cue_card": "Describe a time you needed to use your imagination.\nYou should say:\n- When it was\n- Why you needed to use imagination\n- How difficult or easy it was\n- And explain how you felt about it",
+      "questions_p3": [
+        "Do you think adults can have lots of imagination?",
+        "Do you think imagination is essential for scientists?",
+        "What kinds of jobs need imagination?",
+        "What subjects are helpful for children's imagination?",
+        "What games help develop children's imagination?",
+        "How important is imagination to children?"
+      ],
+      "answer_en": "The time I needed to use my imagination most was when I participated in a design thinking workshop at my company. We were challenged to come up with innovative solutions for improving customer experience within a limited budget. The task required us to think creatively and envision solutions that didn't yet exist. It was quite challenging at first, but as we abandoned conventional thinking, brilliant ideas started flowing. I felt a sense of exhilaration when we finally developed a truly unique concept. I think imagination is crucial in many aspects of life, from solving everyday problems to creating art. As a child, I spent hours playing pretend games with friends, inventing entire worlds and storylines. As an adult, I find myself using imagination less consciously, but it's still there - when I plan events, imagine how a room could be decorated, or think about future goals. I've started keeping a journal where I write down creative ideas that come to me unexpectedly. I've started dedicating time each week to creative activities I used to love as a child - drawing, storytelling, building things. This intentional cultivation of imagination has improved my problem-solving at work and my ability to connect with others. Imagination isn't just for artists - it's essential for everyone.",
+      "answer_cn": "我最需要发挥想象力的时候是参加公司的一个设计思维研讨会。我们面临的挑战是在有限预算内想出改善客户体验的创新方案。这个任务要求我们创造性地思考，设想尚不存在的解决方案。一开始相当具有挑战性，但当我们放弃常规思维后，美好的想法开始涌现。当我们最终开发出一个真正独特的概念时，我感到非常兴奋。 我认为想象力在生活的许多方面都至关重要，从解决日常问题到创作艺术。作为一个孩子，我花了几个小时与朋友玩假装游戏，发明整个世界和故事情节。作为成年人，我发现自己较少有意识地进行想象，但它仍然存在——当我计划活动、想象房间如何装修或思考未来目标时。我开始写日记，记录意外想到的创意想法。 我开始每周专门花时间在我童年喜欢的创意活动上——绘画、讲故事、建造东西。这种对想象力的刻意培养提高了我工作中的解决问题能力和与他人联系的能力。想象力不仅仅为艺术家所需——对每个人都至关重要。"
+    },
+    {
+      "id": "p2-19",
+      "part": 2,
+      "category": "乐于助人的人",
+      "cue_card": "Describe a person who often helps others.\nYou should say:\n- Who this person is\n- How often he/she helps others\n- How/why he/she helps others\n- And explain how you feel about this person",
+      "questions_p3": [
+        "What can children do to help their parents?",
+        "Should children help their parents with household chores?",
+        "What kind of help do people need when looking for a new job?",
+        "Who should people ask for help, colleagues or family members?",
+        "Do you think schools should teach children to do household chores?",
+        "Why are employees reluctant to ask their managers for help?"
+      ],
+      "answer_en": "My neighbour Mrs. Chen is the most helpful person I know. Every weekend, she volunteers at the local community center, teaching elderly residents how to use smartphones. She also regularly prepares meals for the neighbourhood's elderly who live alone. What touches me most is that she does all this without expecting anything in return. Her kindness has inspired me to be more giving and aware of those around me who might need assistance. The most helpful person I know is my aunt who volunteers at a local animal shelter every weekend. Despite working full-time, she dedicates her Saturdays to caring for abandoned pets - walking dogs, cleaning enclosures, and helping with adoption events. She never seeks recognition for this and gets genuine satisfaction from knowing she's making a difference in these animals' lives. Her compassion has inspired our entire family to be more mindful of our responsibility to help those who can't help themselves. Her example has rubbed off on our entire family. We now volunteer together at local community events several times a year. The satisfaction we get from helping others has become a bonding experience that brings us closer together. Her generosity has created a ripple effect in our community.",
+      "answer_cn": "我的邻居陈太太是我认识的最乐于助人的人。每个周末，她都在当地社区中心做志愿者，教老年居民如何使用智能手机。她还定期为独自居住的老人准备饭菜。最让我感动的是，她做这一切都不求回报。她的善良激励我变得更加慷慨，更加关注身边可能需要帮助的人。 我认识的最乐于助人的人是我姑姑，她每个周末都在当地一家动物收容所做志愿者。尽管有全职工作，她将周六奉献给照顾被遗弃的宠物——遛狗、清洁围栏、帮助领养活动。她从不为此寻求认可，从知道自己在这些动物的生活中有所作为中获得真正的满足感。她的同情心激励了我们整个家庭更加关注我们对无法自助者的责任。 她的榜样感染了我们全家。我们现在每年几次在当地的社区活动中一起做志愿者。从帮助他人中获得满足感已成为把我们拉近的纽带。她的慷慨在我们社区产生了连锁反应。"
+    },
+    {
+      "id": "p2-20",
+      "part": 2,
+      "category": "花费超过预期的物品",
+      "cue_card": "Describe an item on which you spent more than expected.\nYou should say:\n- What it is\n- How much you spent on it\n- Why you bought it\n- And explain why you think you spent more than expected",
+      "questions_p3": [
+        "Do you often buy more than you expected?",
+        "What do you think young people spend most of their money on?",
+        "Do you think it is important to save money? Why?",
+        "Do people buy things they don't need?",
+        "Do you think it is the rich people's responsibility to donate money to people in need?",
+        "What kind of things are people happy to pay a high price for?"
+      ],
+      "answer_en": "The item I spent way more than expected on was my laptop. Originally, I planned to buy one around 5,000 yuan for basic work purposes. However, after researching and being advised by friends, I ended up purchasing a MacBook Pro for nearly 15,000 yuan. The better processor, superior display, and longer battery life convinced me it would be a worthwhile investment for my design work. Looking back, I still think it was the right choice because it's significantly improved my productivity. The purchase that cost me more than I expected was actually a laptop I bought two years ago. While the initial price was reasonable, I ended up spending significantly more on software licenses, a protective case, an external hard drive for backup, and eventually a repair when I accidentally spilled coffee on it. In total, I probably spent nearly twice the original purchase price. This experience taught me to always budget for accessories and contingencies when making major purchases. This experience fundamentally changed how I approach major purchases. Now I always research the total cost of ownership, including accessories, maintenance, and potential repairs. This lesson has saved me money and headaches multiple times since. Sometimes the most valuable lessons come from our biggest mistakes.",
+      "answer_cn": "我花费远超预期的物品是我的笔记本电脑。最初，我计划买一台大约5000元用于基本工作。然而，在研究和朋友的建议后，我最终买了一台近15000元的MacBook Pro。更好的处理器、出色的显示屏和更长的电池续航力让我相信这将是对我设计工作的值得投资。回顾过去，我仍然认为这是正确的选择，因为它显著提高了我的效率。 花费超出我预期的购买实际上是两年前买的笔记本电脑。虽然最初的价格很合理，但我在软件许可证、保护壳、备份用外接硬盘上花费了更多，最后还因为意外把咖啡洒在上面而修理了一次。总计，我可能花了近原始购买价格的两倍。这次经历教会我在进行大宗购买时总要预算配件和意外费用。 这次经历从根本上改变了我处理大宗购买的方式。现在我总是研究总拥有成本，包括配件，维护和潜在修理。这教训从此为我节省了多次金钱和头痛。有时候最宝贵的教训来自我们最大的错误。"
+    },
+    {
+      "id": "p2-21",
+      "part": 2,
+      "category": "鼓励别人做不愿做的事",
+      "cue_card": "Describe a time when you encouraged someone to do something that he/she didn't want to do.\nYou should say:\n- Who he or she is\n- What you encouraged him/her to do\n- How he/she reacted\n- And explain why you encouraged him/her to do it",
+      "questions_p3": [
+        "How can leaders encourage their employees?",
+        "When should parents encourage their children?",
+        "What kind of encouragement should parents give?",
+        "Do you think some people are better than others at persuading?",
+        "Should children do everything their parents ask them to do?",
+        "How can employers encourage their staff?"
+      ],
+      "answer_en": "I encouraged my shy classmate Lisa to give a presentation in front of our class. She was extremely nervous about public speaking and wanted to skip it entirely. I spent several days reassuring her that she was well-prepared and capable. I helped her practice multiple times and taught her some breathing techniques for managing anxiety. Eventually, she delivered an excellent presentation and even received compliments from our professor. Seeing her confidence grow afterward was incredibly rewarding. I recently had to encourage my younger brother to start exercising regularly. He was very resistant at first, making excuses about not having time or feeling embarrassed at the gym. I managed to convince him by finding a sport he actually enjoyed - swimming - and going with him the first few times until he felt comfortable. Now he's hooked and goes three times a week on his own. It felt wonderful to help him discover a healthy habit that has significantly improved his mood and energy levels. Witnessing his transformation reminded me that we often underestimate our own capabilities. Sometimes the biggest obstacle to achievement is simply taking the first step. Being an encouraging friend or family member can genuinely change someone's life trajectory. The impact we have on others is profound and often underestimated.",
+      "answer_cn": "我鼓励我害羞的同学Lisa在全班面前做演讲。她对公开演讲非常紧张，想完全放弃。我花了好几天向她保证她已经准备充分、有能力做到。我帮她练习了很多次，并教她一些管理焦虑的呼吸技巧。最终，她完成了一场出色的演讲，甚至收到了教授的表扬。看到她之后信心增强真的让我感到非常欣慰。 我最近不得不鼓励我弟弟开始定期锻炼。他最初非常抵触，找借口说没时间或在健身房感到尴尬。我通过找到他真正喜欢的运动——游泳——并在前几次和他一起去，直到他感到舒适，说服了他。现在他迷上了，每周自己会去三次。帮助他发现一个显著改善了他情绪和精力的健康习惯感觉棒极了。 目睹他的转变让我想起我们经常低估自己的能力。有时候成功的最大障碍就是迈出第一步。成为一个鼓励的朋友或家人可以真正改变某人的人生轨迹。我们对他人的影响是深远的，往往被低估了。"
+    },
+    {
+      "id": "p2-22",
+      "part": 2,
+      "category": "想从事的短期海外工作",
+      "cue_card": "Describe a short-term job you want to have in a foreign country.\nYou should say:\n- Where it is\n- How you know of it\n- What the job is\n- And explain why you want to do it",
+      "questions_p3": [
+        "What short-term jobs do young people do in other countries?",
+        "What challenges do young people face when working abroad?",
+        "What are the benefits of working for an international company?",
+        "What personal skills are required to work in an international company?",
+        "What kind of work can young people do in foreign countries?",
+        "Why are some people unwilling to work in other countries?"
+      ],
+      "answer_en": "The short-term overseas work I'd love to do is a summer teaching assistant program in Australia. I want to work there for about two months during summer vacation, assisting English teachers in local schools. The main reason I'm attracted to this opportunity is that it would allow me to experience a different education system while improving my English skills. I think the cross-cultural experience would be invaluable for my personal growth. The short-term overseas work opportunity I would love to have is a summer internship at a marketing agency in Singapore. I've heard that Singapore's business culture offers excellent professional development while being culturally familiar enough for Chinese professionals to adapt relatively easily. The prospect of working in such a diverse, international environment for a few months seems like it would be incredibly enriching both professionally and personally. I think this experience would broaden my horizons significantly. Singapore's position as an Asian business hub makes it an ideal location for professional development. The multicultural environment would broaden my perspectives while remaining relatively accessible from China. Short-term experiences like this can be career-defining moments that open doors to future opportunities.",
+      "answer_cn": "我想做的短期海外工作是澳大利亚的暑期教学助理项目。我想在那里工作大约两个月，在当地学校协助英语老师。我被这个机会吸引的主要原因是，它能让我体验不同的教育体系，同时提高我的英语水平。我认为这种跨文化体验对我的个人成长将是非常宝贵的。 我非常想拥有的短期海外工作机会是夏季在新加坡的一家营销机构实习。我听说新加坡的商业文化提供优秀的职业发展，同时对中国的专业人士来说文化上也相对熟悉。在这样一个多元化的国际环境中工作几个月，似乎会在职业和个人方面都非常丰富。我认为这次经历会大大拓宽我的视野。 新加坡作为亚洲商业中心的地位使它成为职业发展的理想地点。多元化的工作环境会拓宽我的视野，同时与中国相对接近。像这样的短期经历可能是决定职业生涯的时刻，为未来机会打开大门。"
+    },
+    {
+      "id": "p2-23",
+      "part": 2,
+      "category": "想多了解的野生动物",
+      "cue_card": "Describe a wild animal that you want to learn more about.\nYou should say:\n- What it is\n- When/where you saw it\n- Why you want to learn more about it\n- And explain what you want to learn more about it",
+      "questions_p3": [
+        "Why should we protect wild animals?",
+        "Why are some people more willing to protect wild animals than others?",
+        "Do you think it's important to take children to the zoo to see animals?",
+        "Why do some people attach more importance to protecting rare animals?",
+        "Should people educate children to protect wild animals?",
+        "Is it more important to protect wild animals or the environment?"
+      ],
+      "answer_en": "The wild animal I'd like to learn more about is the giant panda. I saw pandas at the Chengdu Research Base a few years ago and was fascinated by their gentle nature. I want to understand more about their breeding programs and conservation efforts. Pandas are symbols of wildlife conservation, and learning about them could help me understand how we can better protect endangered species. The wild animal I'm most curious to learn more about is the octopus. I've been fascinated by documentaries showing their incredible problem-solving abilities, camouflage skills, and the fact that they have nine brains distributed throughout their body. Each time I learn something new about octopuses, I'm amazed by how different their intelligence is from mammals. I think studying these creatures could revolutionize our understanding of consciousness and intelligence. Learning about cephalopod intelligence has made me question our assumptions about consciousness and intelligence. They perceive the world so differently from vertebrates, suggesting that intelligence has evolved in multiple directions. This challenges us to think more broadly about what it means to be intelligent.",
+      "answer_cn": "我想更多了解的野生动物是大熊猫。几年前我在成都研究基地看过熊猫，被它们温和的天性所吸引。我想更多地了解它们的繁殖计划和保护工作。大熊猫是野生动物保护的象征，了解它们可以帮助我更好地理解如何保护濒危物种。 我最想了解更多的野生动物是章鱼。我一直被展示它们令人难以置信的解决问题能力、伪装技能以及它们身体分布着九个大脑的事实的纪录片所吸引。每次我学习关于章鱼的新知识，我都会被它们的智慧与哺乳动物如此不同所震惊。我认为研究这些生物可以彻底改变我们对意识和智慧的理解。 了解头足类动物的智慧让我质疑我们对意识和智力的假设。它们感知世界的方式与脊椎动物如此不同，表明智力已经沿多个方向进化。这挑战我们更广泛地思考聪明的意义。"
+    },
+    {
+      "id": "p2-24",
+      "part": 2,
+      "category": "擅长音乐的朋友",
+      "cue_card": "Describe a friend of yours who is good at music/singing.\nYou should say:\n- Who he/she is\n- When/where you listen to his/her music/singing\n- What kind of music/songs he/she is good at\n- And explain how you feel when listening to his music/singing",
+      "questions_p3": [
+        "What kind of music is popular in your country?",
+        "What kind of music do young people like?",
+        "What are the differences between young people's and old people's preferences in music?",
+        "What are the benefits of children learning a musical instrument?",
+        "Do you know what kind of music children like today?",
+        "Do you think the government should invest more money in concerts?"
+      ],
+      "answer_en": "My friend Michael is an incredibly talented musician who plays the guitar and writes his own songs. I first heard him perform at an open mic night at our university two years ago. His music blends folk and pop elements beautifully. What I admire most is how his lyrics touch on real emotions and experiences. Listening to his original compositions is always a moving experience - he has a way of making you feel understood. My friend Lily is remarkably talented in music - she plays piano, guitar, and violin, and has the most beautiful singing voice I've ever heard. What's even more impressive is that she never had formal training for most of these instruments; she's entirely self-taught. She often composes her own songs and shares them with our friend group. Being around her musical talent makes me wish I had spent more time developing musical skills when I was younger. Being around her musical talent has made me more appreciative of art in all its forms. I've started attending more concerts and art exhibitions, discovering joy I was missing before. Talent like hers isn't just inspiring - it's transformative for everyone who experiences it.",
+      "answer_cn": "我的朋友迈克尔是一位非常有才华的音乐人，会弹吉他并创作自己的歌曲。两年前我第一次在我们的大学开放麦之夜听到他表演。他的音乐优美地融合了民谣和流行元素。我最钦佩的是他的歌词触及真实的情感和经历。听他原创的音乐总是令人感动的体验——他有一种让人感到被理解的方式。 我的朋友Lily在音乐方面非常有天赋——她弹钢琴、吉他和小提琴，还有我听过的最美的歌声。更令人印象深刻的是，她大部分乐器都没有受过正式训练，完全是自学的。她经常创作自己的歌曲并与我们的朋友群分享。围绕她的音乐才华让我希望自己在年轻时花更多时间发展音乐技能。 围绕她的音乐才华让我更加欣赏各种形式的艺术。我开始参加更多音乐会和艺术展览，发现我以前错过的快乐。像她这样的才华不仅鼓舞人心——对每个体验它的人来说都是变革性的。"
+    },
+    {
+      "id": "p2-25",
+      "part": 2,
+      "category": "重要的好朋友",
+      "cue_card": "Describe a good friend who is important to you.\nYou should say:\n- Who he/she is\n- How/where you got to know him/her\n- How long you have known each other\n- And explain why he/she is important to you",
+      "questions_p3": [
+        "How do children make friends at school?",
+        "How do children make friends when they are not at school?",
+        "Do you think it is better for children to have a few close friends or many casual friends?",
+        "Do you think a child's relationship with friends can be replaced by that with other people, like parents or other family members?",
+        "What are the differences between friends made inside and outside the workplace?",
+        "Do you think it's possible for bosses and their employees to become friends?"
+      ],
+      "answer_en": "My best friend Sarah and I met in elementary school when we were assigned to be deskmates. That was over 15 years ago and we're still extremely close. What makes our friendship special is that we've been through so much together - the stress of exams, heartbreak, family issues. She's the person I can call at 3 AM when something goes wrong. Our friendship has taught me that true friends are rare and invaluable. My best friend since childhood is someone named Wei, and our friendship has survived everything from childhood arguments to adult life challenges. What makes our bond special is our complete honesty with each other - we can say anything without fear of judgment. Even though we now live in different cities and can't see each other as often, we still talk almost daily through text and video calls. Our friendship has taught me that true friendship requires effort, patience, and genuine care for each other's wellbeing. Our friendship has survived relocations, career changes, and the general transitions of adult life. What keeps us close is our commitment to staying in touch and making time for each other despite busy schedules. Real friendship requires effort, and ours has proven that investment is worthwhile.",
+      "answer_cn": "我和最好的朋友萨拉在小学时认识，当时我们被安排成同桌。那是15年多以前了，我们现在仍然非常亲密。我们的友谊特别之处在于我们一起经历了很多——考试的压力、失恋、家庭问题。她是我凌晨3点出事时可以打电话的人。我们的友谊让我明白，真正的朋友是稀有且珍贵的。 我从小到大最好的朋友是一个叫伟的人，我们的友谊经历了从童年争吵到成年生活挑战的一切。我们的特殊纽带是我们彼此之间完全的诚实——我们可以毫不担心被评判地说任何事情。虽然我们现在住在不同的城市，不能经常见面，但我们仍然几乎每天通过短信和视频通话交谈。我们的友谊教会我，真正的友谊需要努力、耐心和对彼此幸福的真正关怀。 我们的友谊经历了搬迁、职业转变和成年生活的普遍过渡，保持活力的，是我们即使日程繁忙仍致力于保持联系的承诺。真正的友谊需要努力，我们的友谊证明了这种投资是值得的。"
+    },
+    {
+      "id": "p2-26",
+      "part": 2,
+      "category": "迷路",
+      "cue_card": "Describe an occasion when you lost your way.\nYou should say:\n- Where you were\n- What happened\n- How you felt\n- And explain how you found your way",
+      "questions_p3": [
+        "Why do some people get lost more easily than others?",
+        "Do you think it is important to be able to read a map?",
+        "Do you think it is important to do some preparation before you travel to new places?",
+        "How can people find their way when they are lost?",
+        "Is a paper map still necessary?",
+        "How do people react when they get lost?"
+      ],
+      "answer_en": "The most memorable time I got lost was during my first week in Beijing when I was still new to the city. I was trying to find my way to a job interview and somehow ended up in the wrong district entirely. I felt a wave of panic but forced myself to stay calm. I used my phone map to reorient myself, asked locals for directions, and eventually made it to the interview with just minutes to spare. The whole experience taught me the importance of allowing extra travel time in unfamiliar cities. The most memorable time I got lost was during a trip to Tokyo with my girlfriend. We were trying to find our way back to our hotel in a neighbourhood where none of the street names made sense to us, and our phone battery had died. After wandering for about an hour, we eventually gave up and took a taxi. The strange thing is that we actually had a wonderful time exploring those unfamiliar streets together. Sometimes getting lost can lead to unexpected adventures. That disorienting experience taught me that sometimes being lost can lead to the most unexpected discoveries. We stumbled upon a charming local market we would never have found following the main tourist areas. Getting lost pushed us off the beaten path and into authentic local experiences.",
+      "answer_cn": "我最难忘的一次迷路是在我刚到北京的第一周，当时我对这个城市还很陌生。我当时正试图找到去面试的路，却不知怎么走到了完全错误的区。我感到一阵恐慌，但强迫自己保持冷静。我用手机地图重新定位，问当地人方向，最终在面试前几分钟赶到了。整个经历让我明白在不熟悉的城市要留出额外的出行时间。 我记忆最深刻的一次迷路是几年前和女朋友去东京旅行时。我们试图找到回酒店的路，但在我们完全不熟悉街名的社区里，我们的手机电池没电了。徘徊了大约一个小时后，我们最终放弃并叫了一辆出租车。奇怪的是，我们实际上在探索那些不熟悉的街道时度过了一段美好的时光。有时候迷路可以带来意想不到的冒险。 那次迷失方向的经历教会我，有时候迷路会带来最意想不到的发现。我们偶然发现了一个迷人的本地市场，我们永远不会在主要旅游区找到它。迷路把我们推离人迹罕至的道路，进入真实的本地体验。"
+    },
+    {
+      "id": "p2-27",
+      "part": 2,
+      "category": "在家族企业工作的人",
+      "cue_card": "Describe a person you know who enjoys working for a family business (e.g. a shop, etc.).\nYou should say:\n- Who he/she is\n- What the business is\n- What his/her job is\n- And explain why he/she enjoys working there",
+      "questions_p3": [
+        "Would you like to start a family business?",
+        "Would you like to work for a family business?",
+        "Why do some people choose to start their own company?",
+        "What are the advantages and disadvantages of family businesses?",
+        "What family businesses do you know in your local area?",
+        "What makes a successful family business?"
+      ],
+      "answer_en": "My uncle has been working in our family's restaurant business for over 20 years. He started as a waiter when he was 18 and now manages the entire operation. What I find admirable is that he truly loves the hospitality industry. He says the best part is building relationships with regular customers who have been dining there for generations. His dedication shows that working in a family business can be deeply rewarding when you share the same passion and values. My cousin works in our family's restaurant business, and it's been fascinating to watch him navigate the unique challenges that come with working with family. He started as a dishwasher when he was fifteen and gradually worked his way up to manager. What impresses me most is how he maintains professional relationships with family members who might otherwise expect special treatment. He's proven that he's there on merit, not just family connection, and has earned respect from all the employees. His experience demonstrates that family businesses can thrive when professionalism and family values are balanced thoughtfully. He's proven that you can maintain warm family relationships while still holding everyone to high professional standards. His success has changed my view of what family businesses can achieve.",
+      "answer_cn": "我的叔叔在我们家族餐馆生意工作了20多年。他18岁时从服务员做起，现在管理整个运营。我钦佩的是他真正热爱服务业。他说最好的部分是能与几代人都在这里用餐的常客建立关系。他的奉献精神表明，当你有相同的热情和价值观时，在家族企业工作可以是非常有回报的。 我的表弟在我们的家族餐厅工作，看着他应对与家人一起工作带来的独特挑战真是令人着迷。他从十五岁时洗碗工开始，逐渐晋升到经理。最让我印象深刻的是他如何与可能期望特殊待遇的家庭成员保持职业关系。他已经证明他凭的是能力，而不仅仅是家庭关系，赢得了所有员工的尊重。 他的经历表明，家庭企业可以在专业精神和家庭价值观的深思熟虑平衡下茁壮成长。他证明了你可以在保持温暖的家庭关系的同时，让每个人都达到高专业标准。他的成功改变了我对家族企业能取得什么成就的看法。"
+    },
+    {
+      "id": "p2-28",
+      "part": 2,
+      "category": "想提升的天赋",
+      "cue_card": "Describe a natural talent (sports, music, etc.) you want to improve.\nYou should say:\n- What it is\n- When you discovered it\n- How you want to improve it\n- And how you feel about it",
+      "questions_p3": [
+        "Do you think artists with talents should focus on their talents?",
+        "Is it possible for us to know whether children who are 3 or 4 years old will become musicians and painters when they grow up?",
+        "Why do people like to watch talent shows?",
+        "Do you think it is more interesting to watch famous people's or ordinary people's shows?",
+        "Do you think it's important to develop children's talents?",
+        "Why do some people like to show their talents online?"
+      ],
+      "answer_en": "The natural talent I'd like to improve is singing. I discovered I could carry a tune when I was in middle school choir, but I never formally trained. Now in my twenties, I want to take voice lessons and learn proper breathing techniques. I feel a bit embarrassed that I didn't pursue it earlier, but better late than never. Who knows, maybe I could perform at open mic nights someday! The skill or talent I would most like to develop further is public speaking. While I'm comfortable speaking in small meetings, the thought of presenting to a large audience makes me extremely nervous. I've started taking small steps by joining a local toastmasters club to practice in a supportive environment. Every time I give a speech there, I feel slightly more confident. I believe overcoming this fear would open many professional opportunities for me. Overcoming this fear has broader applications than just public speaking. The confidence I've gained spills over into job interviews, presentations, and social situations. Personal growth in one area creates positive momentum in others. Each small victory builds momentum for bigger challenges.",
+      "answer_cn": "我想提升的天赋是唱歌。我在中学合唱队时发现自己能唱准调，但从未受过正规训练。现在二十多岁了，我想上声乐课学习正确的呼吸技巧。我有点尴尬自己没有早点追求它，但迟做总比不做好。谁知道呢，也许有一天我可以在开放麦之夜表演！ 我最想进一步发展的技能或天赋是演讲。虽然我在小会议上发言很自如，但一想到要在众多观众面前演讲就让我非常紧张。我已经开始采取小步骤，加入当地的一个演讲俱乐部，在支持性环境中练习。每次我在那里演讲，我都感觉自己更加自信了一点。我相信克服这种恐惧会为我打开许多职业机会。 克服这种恐惧有比公开演讲更广泛的应用。我获得的自信延伸到了求职面试、演示和社交场合。一个领域的个人成长为其他领域创造积极动力。每次小小的胜利都为更大的挑战积累势能。"
+    },
+    {
+      "id": "p2-29",
+      "part": 2,
+      "category": "和亲友享受的晚餐",
+      "cue_card": "Describe a great dinner you and your friend or family members enjoyed.\nYou should say:\n- What you had\n- Who you had the dinner with\n- What you talked about during the dinner\n- And explain why you enjoyed it",
+      "questions_p3": [
+        "Do people prefer to eat out at restaurants or eat at home during the Spring Festival?",
+        "What food do you eat on special occasions, like during the Spring Festival or the Mid-autumn Festival?",
+        "Why do people like to have meals together during important festivals?",
+        "Is it a hassle to prepare a meal at home?",
+        "What do people often talk about during meals?",
+        "People are spending less and less time having meals with their families these days. Is this good or bad?"
+      ],
+      "answer_en": "The best dinner I ever had was a hot pot meal with my closest friends to celebrate our graduation from university. We rented a private room at a popular hot pot restaurant and spent three hours chatting and eating. We reminisced about our university days, shared our career fears and dreams, and made promises to stay close despite living in different cities. The combination of delicious food and meaningful conversation made it an unforgettable evening. The most enjoyable dinner I've had with friends recently was at a hot pot restaurant to celebrate my colleague's promotion. What made it special was the relaxed atmosphere and the interactive nature of hot pot dining - we're all gathered around the same pot, cooking our own food, and having conversations in between. We spent nearly three hours at the table, and by the end, we felt closer as colleagues and some might even say as friends. That evening reminded me that the best moments often happen without planning. The simple act of sharing good food and conversation with people we care about creates happiness that no material purchase can match. I've made it a priority to create more of these spontaneous, joyful gatherings.",
+      "answer_cn": "我吃过的最好的一顿饭是和最亲密的朋友们庆祝大学毕业的火锅。我们在一个受欢迎的火锅店租了一个包间，花了三个小时聊天和吃饭。我们回忆大学时光，分享职业恐惧和梦想，并承诺尽管生活在不同城市也要保持联系。美食和有意义对话的结合使它成为一个难忘的夜晚。 我最近与朋友们共度的最愉快的晚餐是在一家火锅餐厅庆祝同事升职。使其特别的是轻松的氛围和火锅用餐的互动性——我们都围坐在同一口锅旁，自己煮食物，在间隙聊天。我们在那张桌子上待了近三个小时，到最后，作为同事我们感觉更亲近了，有些甚至可以说是朋友。 那个晚上提醒我，最好的时刻往往在没有任何计划的情况下发生。与我们关心的人分享美食和对话这种简单的行为，创造了一种任何物质购买都无法匹配幸福感。我已经优先创造更多这样自发的、欢乐的聚会。"
+    },
+    {
+      "id": "p2-30",
+      "part": 2,
+      "category": "想再去一次的远行",
+      "cue_card": "Describe a long journey you had and would like to take again.\nYou should say:\n- When/where you went\n- Who you had the journey with\n- Why you had the journey\n- And explain why you would like to have it again",
+      "questions_p3": [
+        "Do you think it is a good choice to travel by plane?",
+        "What are the differences between group travelling and travelling alone?",
+        "What do we need to prepare for a long journey?",
+        "Why do some people like making long journeys?",
+        "Why do some people prefer to travel in their own country?",
+        "Why do some people prefer to travel abroad?"
+      ],
+      "answer_en": "The most memorable trip I'd love to take again is my backpacking adventure through Southeast Asia after graduation. I traveled with my college roommate for three weeks, visiting Thailand, Vietnam, and Cambodia. We stayed in hostels, ate street food, and met incredible people from around the world. It was truly liberating to be young and carefree on the open road. I would love to recreate that sense of adventure someday. The trip I would love to take again someday is my visit to the ancient city of Xi'an. The moment I saw the Terracotta Warriors in person, I was completely awestruck by the scale and detail of this archaeological wonder. Beyond the famous warriors, I fell in love with the city's charming old streets, the dramatic night-time city wall, and the most delicious street food I've ever tasted. Every person I met in Xi'an seemed proud of their city's incredible heritage. Xi'an has this rare quality of feeling both ancient and alive simultaneously. Walking through its streets, you can sense the weight of millennia while enjoying modern amenities. It's a destination that rewards repeated visits, with new discoveries waiting each time. I dream of returning to explore more of its hidden treasures.",
+      "answer_cn": "我最难忘且想再进行一次旅行是毕业后在东南亚的背包旅行。我和大学室友一起旅行了三周，访问了泰国、越南和柬埔寨。我们住在青年旅社，吃街头小吃，遇到了来自世界各地的杰出人士。年轻无虑地在开放的道路上旅行真是太自由了。我希望有一天能重现那种冒险感。 我希望有一天能再次进行的旅行是我对古城西安的访问。当我亲眼看到兵马俑时，我完全被这个考古奇迹的规模和细节所震撼。除了著名的兵马俑，我还爱上了这座城市迷人的古老街道、壮观的夜间城墙，以及我吃过的最美味的街头小吃。我在西安遇到的每个人都为这座城市令人难以置信的文化遗产感到自豪。 西安有一种难得的品质，同时感觉古老而充满活力。走在它的街道上，你可以感受到几千年的重量，同时享受现代设施。这是一个值得多次访问的目的地，每次都有新发现。我在梦里回去探索更多隐藏的宝藏。"
+    },
+    {
+      "id": "p2-31",
+      "part": 2,
+      "category": "传统故事",
+      "cue_card": "Describe an interesting traditional story.\nYou should say:\n- What the story is about\n- When/how you knew it\n- Who told you the story\n- And explain how you felt when you first heard it",
+      "questions_p3": [
+        "What kind of stories do children like?",
+        "What are the benefits of bedtime stories for children?",
+        "Why do most children like listening to stories before bedtime?",
+        "What can children learn from stories?",
+        "Do all stories for children have happy endings?",
+        "Is a good storyline important for a movie?"
+      ],
+      "answer_en": "The traditional story that has stayed with me is 'The Cowherd and the Weaver Girl' - the Chinese legend about forbidden love between a fairy and a mortal. My grandmother told me this story every Qixi Festival when I was young. I was always enchanted by the magical elements and moved by the lovers' separation. The story taught me that true love can transcend boundaries, even between heaven and earth. The traditional story I remember from childhood is the legend of the Cowherd and the Weaver Girl, which is China's version of Valentine's Day. My grandmother used to tell me this story on clear summer nights when we would try to see the stars that represent these two lovers across the Milky Way. The story carries themes of true love, perseverance, and the belief that love can transcend even the greatest obstacles. I now share this story with my own children in the same way my grandmother shared it with me. These oral traditions carry wisdom that remains relevant across generations. The themes of perseverance, love, and hope in traditional stories transcend their historical context. Sharing them connects us not just to our ancestors but to the universal human experience. They're cultural treasures worth preserving.",
+      "answer_cn": "一直陪伴我的传统故事是《牛郎织女》——关于仙女与凡人之间禁忌之爱的中国传说。小时候奶奶每年七夕都会给我讲这个故事。我总是被神奇的元素所迷住，被恋人的分离所感动。这个故事教会我，真爱可以超越界限，即使在天与人之间。 我记得童年时的传统故事是牛郎织女的传说，这是中国版的情人节。我的祖母会在晴朗的夏夜给我讲这个故事，我们会试图看到代表这两位恋人的星星横跨银河。这个故事承载着真爱、毅力的主题，以及相信爱可以跨越任何最大障碍的信念。我现在以祖母与我分享的同样方式与我的孩子们分享这个故事。 这些口头传统承载着跨越世代仍然适用的智慧。毅力，真爱和希望的主题超越了它们的历史背景。分享它们不仅把我们与祖先联系起来，也与普遍的人类经验联系起来。它们是值得保存的文化宝藏。"
+    },
+    {
+      "id": "p2-32",
+      "part": 2,
+      "category": "突然停电",
+      "cue_card": "Describe a time when the electricity suddenly went off.\nYou should say:\n- When/where it happened\n- How long it lasted\n- What you did during that time\n- And explain how you felt about it",
+      "questions_p3": [
+        "Which is better, electric bicycles or ordinary bicycles?",
+        "Do you think electric bicycles will replace ordinary bicycles in the future?",
+        "Which is better, electric cars or petrol cars?",
+        "How did people manage to live without electricity in the ancient world?",
+        "Is it difficult for the government to replace all the petrol cars with electric cars?",
+        "Do people use more electricity now than before?"
+      ],
+      "answer_en": "The most memorable blackout happened during a summer thunderstorm two years ago. The power went out for about 4 hours in our entire neighbourhood. Without phones or TV, my family ended up playing board games by candlelight. It was actually wonderful - we talked, laughed, and enjoyed each other's company in a way we rarely do anymore. It reminded me that life can be simple and pleasant without constant digital stimulation. The most memorable time my area experienced a power outage was during a summer thunderstorm a few years ago. Without electricity, there was no air conditioning, internet, or phone charging, and the whole neighbourhood gathered outside because homes became unbearable. Neighbours who had never really spoken before started chatting, and someone brought out a guitar and led an impromptu sing-along. It was a strange but wonderful experience that reminded us of simpler times before constant connectivity. That evening sparked conversations with neighbours we had barely acknowledged before. Without screens to distract us, we rediscovered the pleasure of simple human interaction. We've maintained these new connections since, having formed friendships that might never have developed without that power outage experience.",
+      "answer_cn": "最难忘的一次停电是两年前夏季雷暴期间发生的。我们整个社区停电了大约4个小时。没有手机或电视，我家人在烛光下玩棋盘游戏。这实际上很美好——我们聊天、大笑，并以一种很少再有的方式享受彼此的陪伴。它提醒我，没有持续的电子刺激，生活可以简单愉快。 我的社区经历停电最令人难忘的一次是几年前夏季雷雨期间。没有电，就没有空调、网络或手机充电，整个社区都走到户外，因为家里变得难以忍受。从未真正交谈过的邻居们开始聊天，有人带出了一把吉他，领导了一场即兴的歌唱聚会。这是一段奇特但美妙的经历，提醒我们注意.constant_connectivity之前更简单的时光。 那个晚上引发了与以前几乎不曾认识的邻居们的对话。没有屏幕分散注意力，我们重新发现了简单人类互动的乐趣。从那以后，我们保持了这些新联系，形成了如果没有那次停电可能永远不会发展的友谊。"
+    },
+    {
+      "id": "p2-33",
+      "part": 2,
+      "category": "别人向你道歉",
+      "cue_card": "Describe a time when someone apologized to you.\nYou should say:\n- When it was\n- Who this person is\n- Why he or she apologized to you\n- And how you felt about it",
+      "questions_p3": [
+        "Do you think people should apologize for anything wrong they do?",
+        "Do people in your country like to say 'sorry'?",
+        "On what occasion do people usually apologize to others?",
+        "Why do some people refuse to say 'sorry' to others?",
+        "Do you think every 'sorry' is from the bottom of the heart?",
+        "Are women better than men at recognizing emotions?"
+      ],
+      "answer_en": "My colleague apologized to me last month for taking credit for an idea I shared in a team meeting. At first I felt hurt and angry, but her sincere apology changed my perspective. She explained she had been nervous and accidentally presented it as her own thought. I appreciated her honesty and we resolved the misunderstanding. It actually strengthened our working relationship. The most meaningful apology I ever received came from a close friend who had said something quite hurtful to me during a stressful period at work. I had been quite upset and had distanced myself from our friendship group for a while. One day, she showed up at my door with a hand-written letter explaining her behavior and apologizing sincerely. What touched me most was that she had clearly thought carefully about what she wanted to say, rather than just offering a quick, dismissive apology. Her thoughtfulness in crafting a sincere apology taught me that meaningful apologies require effort and vulnerability. A genuine apology acknowledges the impact of our actions on others, not just our intentions. This experience has made me a better communicator and strengthened our friendship immeasurably.",
+      "answer_cn": "我的同事上个月因为在团队会议上把我分享的想法据为己有而向我道歉。起初我感到受伤和愤怒，但她真诚的道歉改变了我的看法。她解释说她当时很紧张，不小心把它当作自己的想法呈现。我欣赏她的诚实，我们解决了误会。这实际上加强了我们的工作关系。 我收到的最有意义的道歉来自一位亲密的朋友，她曾在工作压力大的时候对我说了一些相当伤害的话。我非常沮丧，有一段时间疏远了我们的朋友圈。有一天，她带着一封手写的信出现在我家门口，解释了她的行为并真诚地道歉。最让我感动的是，她清楚地仔细思考了她想说的话，而不是仅仅提供一个快速、敷衍的道歉。 她制作真诚道歉的深思熟虑教会我，有意义的道歉需要努力和脆弱。一份真诚的道歉承认我们的行为对他人的影响，而不仅仅是我们的意图。这次经历使我成为一个更好的沟通者，并在很大程度上加强了我们的友谊。"
+    },
+    {
+      "id": "p2-34",
+      "part": 2,
+      "category": "学习朋友好习惯",
+      "cue_card": "Describe a good habit your friend has and you want to develop.\nYou should say:\n- Who your friend is\n- What habit he/she has\n- When you noticed this habit\n- And explain why you want to develop this habit",
+      "questions_p3": [
+        "What habits should children have?",
+        "What should parents do to teach their children good habits?",
+        "What influences do children with bad habits have on other children?",
+        "Why do some habits change when people get older?",
+        "How do we develop bad habits?",
+        "What can we do to get rid of bad habits?"
+      ],
+      "answer_en": "My roommate in university had an incredible habit of reading for 30 minutes before sleep every night. Initially I thought it was old-fashioned, but she convinced me to try it. I found that it not only helped me sleep better but also expanded my vocabulary and knowledge. Since graduating, I've adopted this habit and now read about 20 books a year. It's one of the best habits I've ever developed. My roommate in university had an incredibly disciplined morning routine that eventually influenced my own habits. Every day at 6 AM, rain or shine, she would do yoga for an hour before showering and making a proper breakfast. Initially I thought she was obsessive, but I noticed how calm and focused she was throughout the day. Eventually I started joining her for the yoga sessions, and it genuinely transformed my energy levels and concentration. I'm still doing yoga to this day, years after graduation. That shared practice of morning yoga created a bond between us that extended beyond physical health. We held each other accountable and celebrated each other's progress. Learning alongside someone makes the journey more enjoyable and the habits more sustainable. Shared growth creates the deepest connections.",
+      "answer_cn": "我在大学时的室友有一个令人难以置信的习惯，每晚睡前阅读30分钟。起初我认为这很老派，但她说服我试试。我发现它不仅帮助我睡得更好，还扩展了我的词汇量和知识。毕业以来，我保持了这个习惯，现在每年阅读大约20本书。这是我养成的最好的习惯之一。 我大学室友有令人难以置信的纪律性早晨习惯，最终影响了我的习惯。每天早上六点，无论晴雨，她都会做一个小时瑜伽，然后洗澡，做一顿正式的早餐。最初我认为她很执着，但我注意到她一整天都很平静和专注。最终我开始和她一起参加瑜伽课程，这真正改变了我的能量水平和专注力。毕业多年后的今天我仍在做瑜伽。 早晨瑜伽的共同练习在我们之间创造了延伸到身体健康之外的纽带。我们互相监督，庆祝彼此的进步。一起学习使旅程更愉快，习惯更持久。共同的成长创造最深厚的联系。"
+    },
+    {
+      "id": "p2-35",
+      "part": 2,
+      "category": "第一次尝试的兴奋活动",
+      "cue_card": "Describe an exciting activity you have tried for the first time.\nYou should say:\n- What it is\n- When/where you did it\n- Why you thought it was exciting\n- And explain how you felt about it",
+      "questions_p3": [
+        "Why are some people unwilling to try new things?",
+        "Do you think fear stops people from trying new things?",
+        "Why are some people keen on doing dangerous activities?",
+        "Do you think that children adapt to new things more easily than adults?",
+        "What can people learn from doing dangerous activities?",
+        "What are the benefits of trying new things?"
+      ],
+      "answer_en": "The most exciting first experience was bungee jumping during a trip to New Zealand. I'd always been afraid of heights but a friend dared me to try it. Standing on that platform, my heart was pounding so hard I almost backed out. But the moment I jumped, the rush of adrenaline was indescribable - a mix of terror and pure exhilaration. It taught me that growth happens outside our comfort zones. The exciting activity I tried for the first time recently was indoor rock climbing. As someone who has always been afraid of heights, the idea of climbing up a wall and looking down terrified me initially. But my friends convinced me to try the beginner routes, and step by step, I found myself overcoming my fear. The rush of accomplishment when I reached the top of my first route was absolutely incredible. I've been back several times since and can genuinely feel my confidence growing with each session. That climb was a metaphor for challenges we face in life - the higher you go, the more intimidating it seems, but the view at the top makes every moment of doubt worthwhile. I carry this lesson with me whenever I face new challenges. Personal growth happens just outside our comfort zones.",
+      "answer_cn": "最激动人心的第一次体验是在新西兰旅行时蹦极。我一直恐高，但一个朋友激我尝试。站在平台上，我的心跳得如此剧烈，我几乎要退缩。但当我跳下的那一刻，那种肾上腺素的冲动难以形容——恐惧和纯粹兴奋的混合。它教会我，成长发生在我们的舒适区之外。 我最近第一次尝试的令人兴奋的活动是室内攀岩。作为一个一直恐高的人，最初想到爬上一堵墙然后向下看的想法让我害怕。但我的朋友说服我尝试初学者路线，一步一步地，我发现自己克服了恐惧。当我到达第一条路线的顶端时，成就感是绝对难以置信的。从那以后我又回来过几次，每次都能真正感受到自己的信心在增长。 那次攀登是我们人生挑战的隐喻——越高看起来越可怕，但到达顶峰的景色让每一次怀疑都值得。我把这个教训带在身边，每当面对新挑战时。个人成长发生在我们舒适区之外。"
+    },
+    {
+      "id": "p2-36",
+      "part": 2,
+      "category": "钦佩的有创造力的人",
+      "cue_card": "Describe a creative person (e.g. an artist, a musician, an architect, etc.) you admire.\nYou should say:\n- Who he/she is\n- How you knew him/her\n- What his/her greatest achievement is\n- And explain why you think he/she is creative",
+      "questions_p3": [
+        "Do you think children should learn to play musical instruments?",
+        "How do artists acquire inspiration?",
+        "Do you think pictures and videos in news reports are important?",
+        "What can we do to help children keep creative?",
+        "How does drawing help to enhance children's creativity?",
+        "What kind of jobs require creativity?"
+      ],
+      "answer_en": "The creative person I admire most is the Chinese artist Cai Guo-Qiang, known for his spectacular fireworks displays and gunpowder art. I first learned about him when I saw his exhibition at the Guggenheim - the way he transforms simple gunpowder into breathtaking artworks fascinated me. His innovative approach to traditional Chinese art forms and his willingness to take risks inspire me deeply as someone who values creativity. The creative person I admire most is a Chinese architect named Ma Yansong, who designs buildings that integrate nature and modern architecture in unique ways. His buildings often look like mountains, water, or abstract natural forms, which is a refreshing change from typical glass box skyscrapers. I'm inspired by how he stays true to his artistic vision even when it might be easier to follow mainstream trends. His work reminds me that creativity requires courage and conviction. His success demonstrates that creativity requires more than just ideas - it demands courage and persistence. He faced significant opposition before his innovative designs gained acceptance. His journey inspires me to pursue creative solutions even when met with skepticism. True innovation always takes courage.",
+      "answer_cn": "我最钦佩的有创造力的人是中国艺术家蔡国强，以其壮观的烟花表演和火药艺术闻名。我第一次了解他是在古根海姆看到他的展览时——他把简单的火药变成惊人艺术品的方式让我着迷。他将传统中国艺术形式创新化的方法，以及他敢于冒险的精神，作为重视创造力的人深深激励着我。 我最钦佩的有创造力的人是一位名叫马岩松的中国建筑师，他以独特的方式将自然与现代建筑相结合。他的建筑通常看起来像山脉、水或抽象的自然形态，这与典型的玻璃盒摩天大楼截然不同。他坚持艺术视野的方式激励了我，即使随波逐流可能更容易。他的作品提醒我，创意需要勇气和信念。 他的成功表明创造力需要的不仅仅是想法——还需要勇气和坚持。在他创新设计获得认可之前，他面临着巨大的反对。他的人生激励我在面对怀疑时追求创意解决方案。真正的创新总是需要勇气。"
+    },
+    {
+      "id": "p2-37",
+      "part": 2,
+      "category": "家中重要老物件",
+      "cue_card": "Describe an important old thing that your family has kept for a long time.\nYou should say:\n- What it is\n- How/when your family first got this thing\n- How long your family has kept it\n- And explain why this thing is important to your family",
+      "questions_p3": [
+        "What kind of old things do people in your country like to keep?",
+        "Why do people keep old things?",
+        "What are the differences between the things old people keep and those young people keep?",
+        "What are the differences between the things that people keep today and the things that people kept in the past?",
+        "What can we see in a museum?",
+        "What can we learn from a museum?"
+      ],
+      "answer_en": "The most treasured old item in our family is my great-grandmother's sewing machine from the 1950s. It's a heavy cast-iron Singer machine that still works perfectly today. My grandmother learned to sew on it, and then taught my mother, who made all my childhood clothes. While fast fashion has made such skills less common, this machine represents our family's tradition of creativity and resourcefulness. The old item at home that is quite important to our family is a wooden chest that belonged to my grandfather. It was given to him by his own father when he got married, and it contains documents, photographs, and letters spanning three generations of our family. Whenever we open it, we feel connected to ancestors we've never met. The chest itself is beautifully crafted in traditional Chinese style, with metal hinges that have developed a nice patina over the decades. This chest serves as a tangible connection to ancestors I'll never meet. The documents and photographs inside tell stories of struggles and triumphs that shaped our family. In preserving their memory, we gain perspective on our own lives and challenges. Family heritage is a source of strength and identity.",
+      "answer_cn": "我们家族最珍贵的老物件是曾祖母1950年代的缝纫机。这是一台沉重的铸铁胜家缝纫机，至今仍能正常使用。我祖母用它学会了缝纫，然后教我妈妈，她用这台机器为我做了所有童年衣服。虽然快时尚使这些技能变得不那么普遍，但这台机器代表了我们家族创造力和心灵手巧的传统。 家中相当重要的旧物品是我祖父留下的一个木箱。它是结婚时父亲给他的，里面装着跨越我们家三代的文件、照片和信件。每当我们打开它，我们就感觉与从未见过的祖先有联系。这个箱子本身工艺精美，传统中国风格，金属铰链经过数十年形成了漂亮的铜绿。 这个箱子作为我永远无法见到的祖先的有形联系而服务。里面的文件和照片讲述了塑造我们家庭的斗争和胜利的故事。在保护他们的记忆中，我们获得对我们自己生活和我们面临的挑战的视角。家庭遗产是力量和身份的源泉。"
+    },
+    {
+      "id": "p2-38",
+      "part": 2,
+      "category": "第一次用外语",
+      "cue_card": "Describe the time when you first talked in a foreign language.\nYou should say:\n- Where you were\n- Who you were with\n- What you talked about\n- And explain how you felt about it",
+      "questions_p3": [
+        "At what age should children start learning a foreign language?",
+        "Which skill is more important, speaking or writing?",
+        "Does a person still need to learn other languages if he or she is good at English?",
+        "Do you think minority languages will disappear?",
+        "Does learning a foreign language help in finding a job?",
+        "Which stage of life do you think is the best for learning a foreign language?"
+      ],
+      "answer_en": "My first real conversation in English happened when I was 16 during a homestay in Canada. I was terrified to speak at first, but my host family was patient and encouraging. We talked about our hobbies and families over dinner. By the end of the two weeks, I felt so much more confident. That experience showed me that speaking a language is about connection, not perfection. The first time I used a foreign language in a real situation was when I traveled to Thailand and had to communicate in English with hotel staff and taxi drivers. While my English was adequate for classroom situations, using it spontaneously in real conversations was nerve-wracking. There were several awkward moments of misunderstanding, but also proud moments when I successfully negotiated for a better room rate. This experience taught me that language learning must go beyond textbooks to actual practice. That trip sparked a love for language learning that has enriched my life in countless ways. I've since learned basics of two more languages, each opening doors to new cultures and friendships. Breaking through that initial language barrier was the beginning of becoming a more globally-minded person.",
+      "answer_cn": "我第一次用英语真正对话是在加拿大住宿家庭时，当时我16岁。起初我不敢说话，但我的房东一家耐心且鼓励。我们在晚餐时谈论爱好和家庭。两周结束时，我感到自信多了。那次经历让我明白，说语言是关于连接，而不是完美。 我第一次在真实情况下使用外语是我去泰国旅行，必须用英语与酒店工作人员和出租车司机交流的时候。虽然我的英语足以应付课堂情况，但在真实对话中自发使用它令人紧张。有几次尴尬的理解失误，但也有当我成功谈判到更好的房间价格时令人自豪的时刻。这次经历教会我，语言学习必须超越教科书到实际练习。 那次旅行激发了我对语言学习的热爱，以无数种方式丰富了我的生活。此后我又学了两门语言的基础知识，每一种都为我打开了通向新文化和友谊的大门。突破最初的语言障碍是成为一个更具全球视野的人的开始。"
+    },
+    {
+      "id": "p2-39",
+      "part": 2,
+      "category": "社交媒体趣事",
+      "cue_card": "Describe a time you saw something interesting on social media.\nYou should say:\n- When it was\n- Where you saw it\n- What you saw\n- And explain why you think it was interesting",
+      "questions_p3": [
+        "Why do people like to use social media?",
+        "What kinds of things are popular on social media?",
+        "What are the advantages and disadvantages of using social media?",
+        "What do you think of making friends on social network?",
+        "Are there any people who shouldn't use social media?",
+        "Do you think people spend too much time on social media?"
+      ],
+      "answer_en": "The most entertaining thing I saw on social media was a viral video of a cat learning to use a piano. The cat would press keys with its paws whenever its owner played a melody, trying to join in the music. The video was hilarious but also touching - it reminded me how animals can bring joy into our lives. The creativity and humor of the internet never fails to surprise me. The funniest thing I ever saw on social media was a video of a cat that had somehow learned to open doors and kept letting itself into neighbours' apartments. The video was filmed by the bewildered neighbours who kept finding this cat in their living room. The comments section was hilarious, with people suggesting names for the cat and sharing similar stories. That video made me laugh so hard I shared it with all my friends. That viral video phenomenon showed me how content can bring joy to millions, transcending geographic and cultural boundaries. It was a reminder that in our often divided world, simple humor can unite us. Sometimes the most influential content isn't profound - it's simply delightfully funny.",
+      "answer_cn": "我在社交媒体上看到的最有趣的东西是一只猫学弹钢琴的病毒视频。这只猫每当主人弹奏旋律时，就会用爪子按键，试图加入音乐。视频很搞笑，但也很感人——它提醒我动物如何给我们的生活带来快乐。互联网的创造力和幽默总是让我惊讶。 我在社交媒体上看到的最有趣的事情是一只猫学会开门并不断让自己进入邻居公寓的视频。视频是由那些困惑的邻居拍摄的，他们不断发现这只猫在他们的客厅里。评论区很搞笑，人们建议给这只猫起名字并分享类似的故事。那个视频让我笑得那么厉害，我把它分享给了所有朋友。 那次病毒式视频现象向我展示了内容如何给数百万人带来欢乐，超越地理和文化的界限。它提醒我们，在我们这个经常分裂的世界里，简单的幽默可以团结我们。有时候最有影响力的内容不是深刻的——只是可爱有趣的。"
+    },
+    {
+      "id": "p2-40",
+      "part": 2,
+      "category": "弄坏东西",
+      "cue_card": "Describe a time when you broke something.\nYou should say:\n- What it was\n- When/where that happened\n- How you broke it\n- And explain what you did after that",
+      "questions_p3": [
+        "What kind of things are more likely to be broken by people at home?",
+        "What kind of people like to fix things by themselves?",
+        "Do you think clothes produced in the factory are of better quality than those made by hand?",
+        "Do you think handmade clothes are more valuable?",
+        "Is the older generation better at fixing things?",
+        "Do you think elderly people should teach young people how to fix things?"
+      ],
+      "answer_en": "I accidentally broke my roommate's favourite vase last year while cleaning the apartment. I felt terrible - it was a family heirloom from her grandmother in Italy. I immediately apologized and offered to pay for repairs or replacement. She was understanding and said these things can happen. I ended up finding a skilled ceramics repair expert who specialized in kintsugi, the Japanese art of golden repair. The result was even more beautiful than the original. The time I accidentally broke something valuable was when I knocked over a antique vase at a friend's housewarming party. I felt absolutely terrible, but my friend was surprisingly understanding about it. She said the vase had been a gift she never liked anyway, and she was happy to have an excuse to replace it with something she actually wanted. We still laugh about it today, and every time I see a similar vase somewhere, I'm reminded of that awkward but bonding moment. That awkward incident became a cherished memory we still laugh about years later. It taught me that mishaps often become our best stories, and that people are more forgiving than we expect. Being vulnerable and accepting our mistakes is part of building authentic relationships. Imperfection is what makes life interesting.",
+      "answer_cn": "去年我在打扫公寓时不小心打碎了我室友最喜欢的花瓶。我感到非常糟糕——这是她奶奶从意大利传来的传家宝。我立即道歉，并提出支付修理费或赔偿。她很理解，说这些东西可能发生。我最终找到了一位专门从事金缮（日本金修复艺术）的陶瓷修复专家。结果比原来的更美。 我意外打破贵重物品的时候是在朋友乔迁派对上打翻了一个古董花瓶。我感到非常糟糕，但令我的朋友惊讶地表示理解。她说这个花瓶是一个她从来不喜欢的礼物，有人送她的，她很高兴有机会用一个她真正想要的东西替换它。我们直到今天还会拿这件事开玩笑，每次我在某个地方看到类似的花瓶，我都会想起那个尴尬但增进感情的时刻。 那个尴尬的事件成为我们多年后仍然笑声不断的珍贵回忆。它教会我，失误往往成为我们最好的故事，人们比我们预期的更宽容。坦诚地接受我们的错误是建立真实关系的一部分。不完美正是使生活有趣的地方。"
+    },
+    {
+      "id": "p2-41",
+      "part": 2,
+      "category": "感兴趣的科学学科/领域",
+      "cue_card": "Describe an area/subject of science (biology, robotics, etc.) that you are interested in and would like to learn more about.\nYou should say:\n- Which area/subject it is\n- When and where you came to know this area/subject\n- How you get information about this area/subject\n- And explain why you are interested in this area/subject",
+      "questions_p3": [
+        "Why do some children not like learning science at school?",
+        "Is it important to study science at school?",
+        "Which science subject is the most important for children to learn?",
+        "Should people continue to study science after graduating from school?",
+        "How do you get to know about scientific news?",
+        "Should scientists explain the research process to the public?"
+      ],
+      "answer_en": "The scientific field that fascinates me most is artificial intelligence and machine learning. I first became interested during a programming course in university when we built a simple image recognition model. The fact that machines can 'learn' from data seemed like something from science fiction. I follow AI research news regularly and take online courses to stay updated. I believe AI will transform virtually every industry in the coming decades. The scientific field that fascinates me most is astronomy and the study of outer space. The more I learn about the vastness of the universe, the more I realize how small our problems seem in comparison. I've been following SpaceX and NASA missions with great interest, and I find myself staying up late to watch live launches when I can. The idea that humans might become a multi-planetary species in my lifetime is absolutely thrilling. Following space exploration has given me perspective on global cooperation and human potential. The ISS and various space missions bring nations together for common goals, showing what humanity can achieve when we collaborate. These cosmic perspectives make our terrestrial problems seem more manageable.",
+      "answer_cn": "最让我着迷的科学领域是人工智能和机器学习。我第一次对它产生兴趣是在大学编程课程中，当时我们构建了一个简单的图像识别模型。机器能够从数据中'学习'这一事实似乎是科幻小说中的东西。我定期关注AI研究新闻，并参加在线课程保持更新。我相信AI将在未来几十年改变几乎每个行业。 最让我着迷的科学领域是天文学和对外层空间的研究。我越了解宇宙的浩瀚，我们就越能意识到相比之下我们的问题似乎多么渺小。我一直以极大的兴趣关注SpaceX和NASA的任务，当我能的时候熬夜看现场发射。人类在我的有生之年可能成为多行星物种的想法真是令人振奋。 关注太空探索让我对全球合作和人类潜力有了视角。国际空间站和各种太空任务将各国团结在一起实现共同目标，展示了人类在我们合作时能取得什么成就。这些宇宙视角使我们地面上的问题看起来更容易应对。"
+    },
+    {
+      "id": "p2-42",
+      "part": 2,
+      "category": "有用的书",
+      "cue_card": "Describe a book you read that you found useful.\nYou should say:\n- What it is\n- When you read it\n- Why you think it is useful\n- And explain how you felt about it",
+      "questions_p3": [
+        "What are the types of books that young people like to read?",
+        "What should the government do to make libraries better?",
+        "Do you think old people spend more time reading than young people?",
+        "Which one is better, paper books or e-books?",
+        "Have libraries changed a lot with the development of the internet?",
+        "What should we do to prevent modern libraries from closing down?"
+      ],
+      "answer_en": "The most useful book I've read recently is 'Atomic Habits' by James Clear. I picked it up about six months ago when I wanted to improve my productivity. The core idea is that small, consistent improvements compound over time into remarkable results. I applied his 2-minute rule - making new habits easy to start - and have successfully built a daily meditation and exercise routine. It's genuinely changed my daily life. The book I found most useful was actually a self-help book about building healthy habits. It provided a practical framework for making small, sustainable changes that compound over time. I applied the author's suggestions to my morning routine and sleep schedule, and within a few months, I noticed significant improvements in my energy levels and productivity. I've since recommended this book to several friends who were struggling with similar issues. That book sparked a cascade of positive changes in my life. Small habit adjustments led to bigger ones, and suddenly I found myself more productive and content than ever before. The compound effect of small improvements is truly remarkable. Lasting change comes from consistent small actions.",
+      "answer_cn": "我最近读的最有用的书是詹姆斯·克利尔的《原子习惯》。大约六个月前我想提高效率时拿起它。核心思想是，细小、一致的改进会随着时间累积成显著成果。我应用了他的2分钟规则——让新习惯容易开始——并成功建立了每日冥想和锻炼习惯。它真正改变了我的日常生活。 我发现最有用的书实际上是一本关于建立健康习惯的自助书籍。它提供了一个实用的框架来进行小的、可持续的改变，这些改变会随着时间累积。我应用了作者的建议到我的早晨习惯和睡眠时间表中，几个月内，我注意到我的能量水平和生产力有了显著改善。我已经向几个有类似困扰的朋友推荐了这本书。 那本书引发了我生活中积极的连锁变化。小习惯的调整导致更大的改变，突然间我发现自己比以前更有成效、更满足。微小改进的复合效应真是非凡。持久的改变来自持续的小行动。"
+    },
+    {
+      "id": "p2-43",
+      "part": 2,
+      "category": "钦佩的运动员",
+      "cue_card": "Describe a successful sportsperson you admire.\nYou should say:\n- Who he/she is\n- What you know about him/her\n- What he/she is like in real life\n- What achievement he/she has made\n- And explain why you admire him/her",
+      "questions_p3": [
+        "Should students have physical education and do sports at school?",
+        "What qualities should an athlete have?",
+        "Is talent important in sports?",
+        "Is it easy to identify children's talents?",
+        "What is the most popular sport in your country?",
+        "Why are there so few top athletes?"
+      ],
+      "answer_en": "The athlete I admire most is Chinese table tennis legend Ma Long. His achievements are legendary - multiple Olympic golds and world championships. What I respect most is his continuous evolution of his game despite being at the top for so long. He never became complacent and always found ways to improve. His discipline and dedication show that greatness requires constant effort, not just natural talent. The athlete I admire most is not the most famous one in his sport, but a marathon runner who overcame serious injury to compete at the Olympic level. His story of perseverance through multiple surgeries and setbacks resonated deeply with me. Even though he never won a medal at the Olympics, his determination to return to competitive running after everything he went through was more inspiring than any victory. He reminds me that the human spirit can overcome almost any obstacle. His journey demonstrates that setbacks aren't the end but often the beginning of something better. His Olympic dreams were shattered by injury, but he found new purposes and meanings through para-athletics. His resilience teaches us that our worth isn't determined by any single outcome. Failure is just feedback.",
+      "answer_cn": "我最钦佩的运动员是中国的乒乓球传奇马龙。他的成就传奇——多次奥运金牌和世界冠军。我最尊敬的是尽管在巅峰这么久，他仍在不断进化自己的技术。他从不自满，总是想办法改进。他的纪律性和奉献精神表明，伟大需要持续的努力，而不仅仅是天赋。 我最钦佩的运动员不是他运动中最著名的，而是一位在严重受伤后仍在奥运级别参赛的马拉松运动员。他通过多次手术和挫折恢复比赛的历程深深引起了我的共鸣。虽然他从没有在奥运会上获得奖牌，但他在经历了一切之后重返竞技跑步的决心比任何胜利都更令人鼓舞。他提醒我，人类精神可以克服几乎任何障碍。 他的旅程表明挫折不是终点，而是往往新开始的起点。他的奥运梦想因伤破灭了，但他在残奥会中找到了新的目标和意义。他的韧性告诉我们，我们的价值不是由任何一个结果决定的。失败只是反馈。"
+    },
+    {
+      "id": "p2-44",
+      "part": 2,
+      "category": "童年喜欢的玩具",
+      "cue_card": "Describe a toy you liked in your childhood.\nYou should say:\n- What kind of toy it is\n- When you received it\n- How you played it\n- And how you felt about it",
+      "questions_p3": [
+        "How do advertisements influence children?",
+        "Should advertising aimed at kids be prohibited?",
+        "What's the difference between the toys kids play with now and those they played with in the past?",
+        "Do you think parents should buy more toys for their kids or spend more time with them?",
+        "What's the difference between the toys boys play with and girls play with?",
+        "What are the advantages and disadvantages of modern toys?"
+      ],
+      "answer_en": "My most cherished childhood toy was a stuffed teddy bear named Brownie that I received on my 5th birthday. I took him everywhere - to school, on trips, even to the doctor. Brownie was my confidant during scary thunderstorms and helped me feel safe. I still have him in a box somewhere, and whenever I see him, memories of my simple, happy childhood come flooding back. My favourite toy as a child was actually a simple stuffed bear that my grandfather gave me on my third birthday. I named him Bear-Bear and brought him everywhere - to school, on trips, and to grandma's house. Looking back, Bear-Bear was probably just an ordinary toy, but the memories and comfort he provided were extraordinary. I still have him stored safely in a box, and sometimes I take him out and share his story with my own kids. Bear-Bear taught me about companionship and comfort during the uncertain years of childhood. That emotional attachment to objects diminishes as we age, but the memories remain vivid. These childhood relationships shape our emotional development in ways we rarely appreciate until much later in life.",
+      "answer_cn": "我童年最珍爱的玩具是一只名叫布朗尼的毛绒泰迪熊，是我5岁生日时收到的。我带他去任何地方——上学、旅行、甚至看医生。布朗尼是我在可怕雷雨天气时的知己，帮助我感到安全。我仍然把他保存在某个盒子里，每当看到他，我童年简单幸福的回忆就会涌上心头。 我童年最喜欢的玩具实际上是我祖父在我三岁生日时给我的一个简单的毛绒熊。我给它起名叫熊熊，并带着它到处走——去学校、旅行、到奶奶家。回想起来，熊熊可能只是一个普通的玩具，但它提供的回忆和安慰是非凡的。我仍然把它安全地存放在一个盒子里，有时候我会把它拿出来与我的孩子们分享它的故事。 熊熊在我的童年不确定性岁月中教会了我关于陪伴和安慰。那些对物体的情感依恋随着我们长大而减少，但记忆仍然生动。这些童年关系以我们很少注意到的方 型塑了我们的情感发展。"
+    },
+    {
+      "id": "p2-45",
+      "part": 2,
+      "category": "别人帮忙下做的决定",
+      "cue_card": "Describe an important decision made with the help of other people.\nYou should say:\n- What the decision was\n- Why you made the decision\n- Who helped you make the decision\n- And how you felt about it",
+      "questions_p3": [
+        "What kind of decisions do you think are meaningful?",
+        "What important decisions should be made by teenagers themselves?",
+        "Why are some people unwilling to make quick decisions?",
+        "Do people like to ask for advice more for their personal life or their work?",
+        "Why do some people like to ask others for advice?"
+      ],
+      "answer_en": "The most significant decision I made with help from others was choosing my university major. I was torn between studying engineering, which my parents preferred, and pursuing design, which I was passionate about. My career counselor helped me understand my strengths and motivations. In the end, I chose industrial design - a perfect blend of both worlds. With hindsight, seeking advice was the right call as I'm now in a career I love. The decision I made with someone's help was choosing my university major. I was completely lost between several options and was starting to panic as the deadline approached. My high school counselor spent two hours with me exploring my interests, strengths, and career goals, and helped me realize that I should follow what I was genuinely passionate about rather than what seemed most prestigious. Her guidance led me to choose a field I've genuinely enjoyed and built a successful career in. Her guidance helped me avoid a decision I might have regretted for years. Sometimes we need external perspective to see our situation clearly. The best mentors don't decide for us but help us discover our own path. Her investment in my future was a gift I've tried to pay forward to others.",
+      "answer_cn": "我在别人帮助下做出的最重要的决定是选择大学专业。我在工程（我父母希望的）和我热爱的设计之间纠结。我的职业顾问帮助我了解自己的优势和动机。最后，我选择了工业设计——两全其美的结合。事后看来，寻求建议是正确的，因为我现在从事的是我热爱的职业。 在别人帮助下我做出的决定是选择我的大学专业。我完全迷失在几个选择之间，随着截止日期临近开始恐慌。我的高中辅导员花了两个小时和我一起探索我的兴趣、优势和职业目标，帮助我意识到我应该遵循我真正热爱的而不是看起来最光鲜的东西。她的指导让我选择了一个我真正喜欢并建立了成功事业的领域。 她的指导帮助我避免了一个我可能会后悔多年的决定。有时候我们需要外部视角来清楚看待自己的处境。最好的导师不是为我们做决定，而是帮助我们发现自己的道路。她对我未来的投资是我一直想要报答的礼物。"
+    },
+    {
+      "id": "p2-46",
+      "part": 2,
+      "category": "等待特别事情",
+      "cue_card": "Describe a time when you waited for something special that would happen.\nYou should say:\n- What you waited for\n- Where you waited\n- Why it was special\n- And explain how you felt while you were waiting",
+      "questions_p3": [
+        "On what occasions do people usually need to wait?",
+        "Who behave better when waiting, children or adults?",
+        "Compared to the past, are people less patient now? Why?",
+        "What are the positive and negative effects of waiting on society?",
+        "Why are some people unwilling to wait?",
+        "Where do children learn to be patient, at home or at school?"
+      ],
+      "answer_en": "The longest I ever waited for something was for my university admission letter. After submitting my application, the waiting period felt eternal - almost 3 months of uncertainty. I checked my email dozens of times daily and couldn't focus on anything else. When the acceptance finally arrived, the relief and joy were overwhelming. That experience taught me patience and how to handle anxiety about uncertain outcomes. The most memorable time I waited for something special was the night before my wedding. Despite being exhausted from preparations, I couldn't sleep at all because I was so excited and nervous about the next day. Lying in bed, I kept thinking about all the possibilities and the life I would build with my partner. The anticipation was almost unbearable in the best possible way. That sleepless night remains one of the most memorable of my life. The anticipation was so intense it made the actual event almost anticlimactic. But the memory of that hopeful night has stayed with me forever - that feeling of standing on the threshold of a new chapter. Sometimes the waiting and hoping are as meaningful as the event itself.",
+      "answer_cn": "我最漫长的一次等待是等我的大学录取通知书。提交申请后，等待期感觉漫无止境——将近3个月的不确定。我每天检查邮件几十次，无法集中精力做任何事情。当录取通知终于到来时，解脱和喜悦是压倒性的。那次经历教会我耐心，以及如何处理对不确定结果的焦虑。 我等待特别事情最难忘的一次是我婚礼的前一天晚上。尽管准备工作让我筋疲力尽，我完全睡不着，因为我为第二天感到兴奋和紧张。躺在床上，我一直想着各种可能性，以及我将和我的伴侣一起建立的生活。期待几乎是难以忍受的美妙。那是我一生中最难忘的失眠之夜。 期待是如此强烈，以至于实际事件几乎成了反高潮。但那个充满希望的夜晚的记忆永远留在我心中——那种站在新篇章门槛上的感觉。有时候，等待和希望与事件本身一样有意义。"
+    },
+    {
+      "id": "p2-47",
+      "part": 2,
+      "category": "购物服务",
+      "cue_card": "Describe a time when you received good service in a shop/store.\nYou should say:\n- Where the shop is\n- When you went to the shop\n- What service you received from the staff\n- And explain how you felt about the service",
+      "questions_p3": [
+        "Why are shopping malls so popular in China?",
+        "What are the advantages and disadvantages of shopping in small shops?",
+        "Why do some people not like shopping in small shops?",
+        "What are the differences between online shopping and in-store shopping?",
+        "What are the advantages and disadvantages of shopping online?",
+        "Can consumption drive economic growth?"
+      ],
+      "answer_en": "The best service I ever received was at a small boutique in Shanghai. The salesperson noticed I was looking for a gift for an important person. Instead of pushing the most expensive items, she took time to understand my needs and budget. She even gift-wrapped it beautifully without extra charge and gave me tips on presentation. Her genuine helpfulness made me feel valued as a customer, not just a sale. The shopping service I found most convenient was actually a personal styling subscription that sends curated outfits to your door based on your preferences and measurements. As someone who finds shopping overwhelming and time-consuming, being able to try on clothes at home, keep what I like, and return the rest has been transformative. The stylists they assign are surprisingly good at understanding my taste, and I've discovered brands I never would have found on my own. This service has saved me countless hours and introduced me to styles I never would have discovered alone. The convenience factor is significant, but the personalized curation is what makes it truly valuable. In a world of overwhelming choices, thoughtful guidance is increasingly precious.",
+      "answer_cn": "我受到最好的服务是在上海一家小精品店。售货员注意到我在为重要的人寻找礼物。她没有推销最贵的商品，而是花时间了解我的需求和预算。她甚至免费精美包装，还给我关于如何赠送的建议。她的真诚帮助让我感到作为客户被重视，而不仅仅是一笔销售。 我发现最方便的购物服务实际上是一个个人造型订阅，根据你的偏好和尺码将策划好的服装送到你家。作为一个觉得购物压力大且耗时的人，能够在家里试穿衣服，留下我喜欢的，退回其余的，已经改变了游戏规则。他们分配的造型师非常擅长理解我的品味，我发现自己发现了一些我自己永远不会找到的品牌。 这项服务为我节省了无数时间，向我介绍了我独自永远不会发现风格。便利因素很重要，但个性化的策划才是真正有价值的。在一个充满压倒性选择的世界里，周到的指导越来越珍贵。"
+    },
+    {
+      "id": "p2-48",
+      "part": 2,
+      "category": "自然之地",
+      "cue_card": "Describe a natural place (e.g. parks, mountains, etc.).\nYou should say:\n- Where this place is\n- How you knew this place\n- What it is like\n- And explain why you like to visit it",
+      "questions_p3": [
+        "What kind of people like to visit natural places?",
+        "What are the differences between a natural place and a city?",
+        "Do you think that going to the park is the only way to get close to nature?",
+        "What can people gain from going to natural places?",
+        "Are there any wild animals in the city?",
+        "Do you think it is a good idea to let animals stay in local parks for people to see?"
+      ],
+      "answer_en": "My favourite natural place is a hidden waterfall about 2 hours outside my hometown. I discovered it during a hiking trip with friends two summers ago. The waterfall cascades down mossy rocks into a crystal-clear pool perfect for swimming. It's completely untouched by tourism - no vendors, no facilities, just pure nature. I go back every summer to disconnect from technology and recharge in peaceful surroundings. The most beautiful natural place I've visited is Zhangjiajie National Park, with its towering sandstone pillars that seem to float above the clouds. When I first saw these pillars emerging from the mist, I genuinely felt like I had stepped into a fantasy world. The experience was almost spiritual - walking through the park with morning mist swirling around you, it's easy to understand why ancient Chinese painters struggled to capture nature's grandeur in their art. Zhangjiajie makes you feel like you've stepped into a traditional Chinese ink painting. The mist and light create an ever-changing landscape that feels almost supernatural. No photograph truly captures the scale and atmosphere of this place. Some experiences must be witnessed in person to be believed.",
+      "answer_cn": "我最喜欢的自然之地是我家乡外约2小时路程的一个隐藏瀑布。两年前我和朋友们徒步旅行时发现了它。瀑布从苔藓岩石上倾泻而下，汇入一个清澈的泳池。没有旅游开发——没有小贩，没有设施，只有纯粹的大自然。我每年夏天都回去，在宁静的环境中远离电子设备，重新充电。 我访问过的最美丽自然之地是张家界国家公园，那里有高耸的石柱，似乎漂浮在云层之上。当我第一次看到这些从雾中升起的石柱时，我真的觉得自己踏入了一个幻想世界。这次体验几乎是精神上的——在清晨的薄雾中穿过公园环绕着你，很容易理解为什么古代中国画家努力在他们的艺术中捕捉大自然的雄伟。 张家界让你感觉仿佛踏入了一幅传统水墨画。薄雾和光线创造的不断变化的景观感觉几乎超自然。没有一张照片能真正捕捉到这地方的规模和氛围。有些体验必须亲眼目睹才能相信。"
+    },
+    {
+      "id": "p2-49",
+      "part": 2,
+      "category": "想再去一次的城市",
+      "cue_card": "Describe a city that you have been to and would like to visit again.\nYou should say:\n- When you visited it\n- What you did there\n- What it was like\n- And explain why you would like to visit it again",
+      "questions_p3": [
+        "What's the difference between the city and the countryside?",
+        "Some people say large cities are suitable for old people. What do you think?",
+        "Do you think it is possible that all of the population move to cities?",
+        "Do you think people in the countryside are friendlier than people in the city?",
+        "Are there any changes in your city?",
+        "What should the government do to improve citizens' safety?"
+      ],
+      "answer_en": "The city I'd love to visit again is Kyoto, Japan. I went there during cherry blossom season three years ago and was enchanted by its beauty - ancient temples surrounded by pink and white blooms, traditional wooden houses, peaceful zen gardens. What struck me most was how the city preserved its cultural heritage while being modern. I want to return to experience the autumn foliage and visit the bamboo groves. The city I most want to visit again is Paris. I went for a short weekend trip years ago, and while I loved the iconic sights and the food, I felt like I barely scratched the surface. There's something magical about walking along the Seine in the evening or discovering a hidden courtyard garden in Le Marais. I keep seeing pictures of places my friends have visited since then, and I add them to my ever-growing list of things to see next time. Paris has this uncanny ability to surprise you even after multiple visits. Hidden gardens, lesser-known museums, and quiet cafes reward the curious traveler. Each return trip reveals new layers of this endlessly fascinating city. The best destinations always have more to offer than a single visit can reveal.",
+      "answer_cn": "我想再次访问的城市是日本京都。三年前我在樱花季去了那里，被它的美丽所迷住——古老的寺庙被粉白色花朵环绕，传统木屋，宁静的禅宗花园。最打动我的是这座城市在现代化的同时如何保留其文化遗产。我想回去体验秋叶，参观竹林。 我最想再次访问的城市是巴黎。几年前我去过一个短途周末旅行，虽然我喜欢标志性的景点和食物，但我觉得我几乎没有触及表面。晚上沿着塞纳河散步或在玛黑区发现一个隐藏的庭院花园都有一种神奇的感觉。我不断看到我的朋友们从那以后访问的地方的图片，我把它们添加到我不断增长的清单中，作为下次要看的清单。 巴黎有一种神奇的能力，即使多次访问也能给你惊喜。隐藏的花园、较不知名的博物馆和安静的咖啡馆奖励好奇的旅行者。每次回访都会发现这座无穷魅力城市的新层次。最好的目的地总是提供比单次访问能揭示的更多。"
+    },
+    {
+      "id": "p2-50",
+      "part": 2,
+      "category": "商店",
+      "cue_card": "Describe a shop/store you enjoy visiting.\nYou should say:\n- What the shop's name is\n- Where it is\n- How often you visit it\n- And explain why you like to visit it",
+      "questions_p3": [
+        "Do people in your country go to the shopping mall frequently?",
+        "How have people's shopping habits changed in recent decades?",
+        "Do you think shops and shopping malls will disappear in the future?",
+        "What are the differences between shopping in street markets and big shopping malls?",
+        "What are the differences in the shopping habits of different age groups?",
+        "What are the differences between shopping online and in-store?"
+      ],
+      "answer_en": "The shop I enjoy most is a small independent bookstore near my apartment called 'The Reader's Corner'. What makes it special is the curated selection - the owner clearly has great taste and recommends books based on your preferences rather than best-seller lists. They also host monthly book clubs and author readings. It feels like a community space for book lovers, not just a retail store. The shop I enjoy most is a small independent bookstore near my apartment called The Readers Corner. What makes it special is the curated selection - the owner clearly has great taste and recommends books based on your preferences rather than best-seller lists. They also host monthly book clubs and author readings. It feels like a community space for book lovers, not just a retail store. I often spend hours there on Sunday afternoons just browsing and discovering new authors. In an age of online shopping and giant chain bookstores, places like this feel like precious refuges. The personal touch and curated selection represent everything that gets lost in algorithmic recommendations. Supporting independent booksellers feels like preserving an important part of our cultural ecosystem.",
+      "answer_cn": "我喜欢最多的商店是公寓附近一家叫「读者角落」的小独立书店。它的特别之处在于精选的选择——店主显然有很好的品味，根据你的喜好而不是畅销书单推荐书籍。他们还每月举办读书会和作家朗读会。它感觉像是书友会的社区空间，而不仅仅是零售店。 我最喜欢的商店是我公寓附近一家叫读者角落的小独立书店。它的特别之处在于策划的选择——店主显然有很好的品味，根据你的偏好而不是畅销书单推荐书籍。他们还每月举办读书会和作家朗读会。它感觉像是书友会的社区空间，而不仅仅是零售商店。我经常在周日下午在那里花几个小时只是浏览和发现新作者。 在网购和大型连锁书店的时代，这样的地方感觉像珍贵的避难所。个人化的触摸和策划的选择代表了算法推荐中失去的一切。支持独立书店感觉像在保存我们文化生态系统的重要组成部分。"
+    },
+    {
+      "id": "p2-51",
+      "part": 2,
+      "category": "安静的地方",
+      "cue_card": "Describe a quiet place you like to go.\nYou should say:\n- Where it is\n- How you knew it\n- How often you go there\n- What you do there\n- And explain how you feel about the place",
+      "questions_p3": [
+        "Is it easy to find quiet places in your country? Why?",
+        "How do people spend their leisure time in your country?",
+        "How does technology affect the way people spend their leisure time?",
+        "Do you think only old people have time for leisure?",
+        "Why do old people prefer to live in quiet places?",
+        "Why are there more noises made at home now than in the past?"
+      ],
+      "answer_en": "My favourite quiet spot is a small temple garden near my university campus. I discovered it during my freshman year when I needed a place to study and escape dorm noise. The garden has a beautiful koi pond and ancient stone benches. I go there almost weekly to read, meditate, or simply watch the fish. There's something profoundly calming about being surrounded by centuries-old architecture and nature. My favourite quiet spot is a small temple garden near my university campus. I discovered it during my freshman year when I needed a place to study and escape dorm noise. The garden has a beautiful koi pond and ancient stone benches. I go there almost weekly to read, meditate, or simply watch the fish. Theres something profoundly calming about being surrounded by centuries-old architecture and nature. This place has become an important part of my life. This garden has been my sanctuary through university stresses, job challenges, and personal losses. There's something healing about ancient trees and still water that modern environments simply can't replicate. Finding such pockets of peace has been essential for my mental health and clarity.",
+      "answer_cn": "我最喜欢的安静地方是大学校园附近的一个小寺庙花园。我大一需要找个地方学习和逃避宿舍噪音时发现了它。花园有一个美丽的锦鲤池和古老的石凳。我几乎每周都去那里读书、冥想，或者只是看鱼。被几个世纪古老的建筑和大自然包围，有一种深刻的平静感。 我最喜欢的安静地方是大学校园附近的一个小寺庙花园。我大一需要找个地方学习和逃避宿舍噪音时发现了它。花园有一个美丽的锦鲤池和古老的石凳。我几乎每周都去那里读书、冥想，或者只是看鱼。被几个世纪古老的建筑和大自然包围，有一种深刻的平静感。这个地方已经成为我生活中的重要一部分。 这个花园已经成为我穿过大学压力、工作挑战和个人失落时的避难所。古代树木和静止的水有某种治愈品质，这是现代环境根本无法复制的。找到这样的宁静之地对我的心理健康和清晰思考至关重要。"
+    },
+    {
+      "id": "p2-52",
+      "part": 2,
+      "category": "喜欢的电视/网络节目",
+      "cue_card": "Describe a TV or online program you like to watch.\nYou should say:\n- What it is\n- What it is about\n- Who you watch it with\n- And explain why you like to watch it",
+      "questions_p3": [
+        "What programs do people like to watch in your country?",
+        "Do people in your country like to watch foreign TV programs?",
+        "What's the benefit of letting kids watch animal videos than visiting zoos?",
+        "Do teachers play videos in class in your country?",
+        "Do you think watching talk shows is a waste of time?",
+        "Do you think we can acquire knowledge from watching TV programs?"
+      ],
+      "answer_en": "My favourite TV program is a Chinese cooking show called 'A Bite of China' that showcases food culture across different regions. I watch it with my whole family every Sunday evening - it's become a tradition. The cinematography is beautiful and I learn about regional customs and traditions through food stories. It inspires me to try new recipes and reminds me of home cooking. My favourite TV program is a Chinese cooking show called A Bite of China that showcases food culture across different regions. I watch it with my whole family every Sunday evening - it has become a tradition. The cinematography is beautiful and I learn about regional customs and traditions through food stories. It inspires me to try new recipes and reminds me of home cooking. Some episodes have brought tears to my eyes with their beautiful storytelling. That cooking show sparked my interest in regional Chinese cuisines I had never explored. I've since traveled specifically to try dishes I saw on the program. Food media has this amazing ability to inspire culinary adventures and deepen appreciation for cultural diversity. Every episode opens a window to a different part of China.",
+      "answer_cn": "我最喜欢的电视节目是叫《舌尖上的中国》的中国烹饪节目，展示不同地区的饮食文化。我和全家人每周日晚上一起看——这已成为传统。 cinematography很美，我通过食物故事了解地区习俗和传统。它激励我尝试新食谱，让我想到家里的烹饪。 我最喜欢的电视节目是叫《舌尖上的中国》的中国烹饪节目，展示不同地区的饮食文化。我和全家人每周日晚上一起看——这已成为传统。摄影很美，我通过食物故事了解地区习俗和传统。它激励我尝试新食谱，让我想到家里的烹饪。有些集数的美丽故事讲述让我感动落泪。 那个烹饪节目激发了我对中国我从未探索过的地域美食的兴趣。我后来专门旅行去尝试我在节目中看到的菜肴。美食媒体有这种惊人的能力激发烹饪冒险，加深对文化多样性的欣赏。每一集都为中国人生活的不同地区打开了一扇窗户。"
+    },
+    {
+      "id": "p2-53",
+      "part": 2,
+      "category": "生活中离不开的东西",
+      "cue_card": "Describe something that you can't live without (not a computer/phone).\nYou should say:\n- What it is\n- What you do with it\n- How it helps you in your life\n- And explain why you can't live without it",
+      "questions_p3": [
+        "Why are children attracted to new things (such as electronics)?",
+        "Why do some grown-ups hate to throw out old things (such as clothes)?",
+        "Is the way people buy things affected? How?",
+        "What do you think influences people to buy new things?",
+        "Why do all children like toys?",
+        "Do you think it is good for a child to always take his or her favourite toy with them all the time?"
+      ],
+      "answer_en": "The thing I simply cannot live without is my glasses. I'm extremely nearsighted - without them, I literally can't see beyond a few inches. Beyond functionality, my glasses are part of my identity - I've chosen frames that reflect my personality. They're always on my face, the first thing I reach for in the morning. Without them, daily life would be extremely challenging. The thing I simply cannot live without is my glasses. Im extremely nearsighted - without them, I literally cannot see beyond a few inches. Beyond functionality, my glasses are part of my identity - I have chosen frames that reflect my personality. They are always on my face, the first thing I reach for in the morning. Without them, daily life would be extremely challenging. I always carry a backup pair in my bag in case I lose or break my primary pair. This dependency on glasses has made me reflect on how we all rely on various tools and systems that we take for granted. We're all dependent on something - whether technology, relationships, or support systems. Recognizing our dependencies can foster gratitude and humility. None of us are truly self-sufficient.",
+      "answer_cn": "我不能没有的东西是我的眼镜。我高度近视——没有它们，我几乎看不见几英寸外的东西。除了功能性，我的眼镜是我身份的一部分——我选择了反映我个性的镜框。它们总是在我脸上，是我早上第一个拿起的东西。没有它们日常生活会非常具有挑战性。 我完全离不开的东西是我的眼镜。我高度近视——没有它们，我真的看不见几英寸外的东西。除了功能性，我的眼镜是我身份的一部分——我选择了反映我个性的镜框。它们总是在我脸上，是我早上第一个拿起的东西。没有它们，日常生活会非常具有挑战性。我总是在包里带着备用眼镜，以防我丢失或打破主眼镜。 对眼镜的这种依赖让我反思我们如何都依赖我们视为理所当然的各种工具和系统。我们都依赖某些东西——无论是技术、人际关系还是支持系统。认识到我们的依赖可以培养感恩和谦逊。我们没有人是真正自给自足的。"
+    }
+  ]
+}
