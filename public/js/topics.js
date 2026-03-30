@@ -6,7 +6,7 @@ const Topics = {
 
   async load() {
     try {
-      const response = await fetch('/api/topics');
+      const response = await fetch('/data/topics.json');
       this.data = await response.json();
       return this.data;
     } catch (error) {
