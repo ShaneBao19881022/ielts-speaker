@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>嘻嘻雅思口语 - 高效备考</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- WeChat SDK -->
+  <script src="https://res.wx.qq.com/open/js/jweixin-1.6.0.js"></script>
+</head>
+<body>
+  <div class="app">
+    <!-- Header -->
+    <header class="header">
+      <div class="header-content">
+        <div class="logo">
+          <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/>
+            <path d="M19 10v2a7 7 0 0 1-14 0v-2"/>
+            <line x1="12" y1="19" x2="12" y2="22"/>
+          </svg>
+          <span class="logo-text">嘻嘻雅思口语</span>
+        </div>
+        <nav class="nav-tabs">
+          <button class="tab-btn active" data-tab="topics">
+            <svg class="tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+              <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+            </svg>
+            练习
+          </button>
+          <button class="tab-btn" data-tab="record">
+            <svg class="tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/>
+              <path d="M19 10v2a7 7 0 0 1-14 0v-2"/>
+              <line x1="12" y1="19" x2="12" y2="22"/>
+            </svg>
+            录音
+          </button>
+          <button class="tab-btn" data-tab="homework">
+            <svg class="tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+              <polyline points="14 2 14 8 20 8"/>
+              <line x1="16" y1="13" x2="8" y2="13"/>
+              <line x1="16" y1="17" x2="8" y2="17"/>
+              <polyline points="10 9 9 9 8 9"/>
+            </svg>
+            作业批改
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+      <!-- Topics View -->
+      <section id="topics-view" class="view active">
+        <div class="view-header">
+          <h1>雅思口语题库</h1>
+          <p class="subtitle">2026年1-4月最新题目</p>
+        </div>
+
+        <!-- Part Filter -->
+        <div class="part-filter">
+          <button class="filter-btn active" data-part="all">全部</button>
+          <button class="filter-btn" data-part="1">Part 1</button>
+          <button class="filter-btn" data-part="2">Part 2</button>
+          <button class="filter-btn" data-part="3">Part 3</button>
+        </div>
+
+        <!-- Stats -->
+        <div class="stats-row">
+          <div class="stat-card">
+            <span class="stat-number" id="total-topics">0</span>
+            <span class="stat-label">总题目</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number" id="part1-count">0</span>
+            <span class="stat-label">Part 1</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number" id="part2-count">0</span>
+            <span class="stat-label">Part 2</span>
+          </div>
+        </div>
+
+        <!-- Topics List -->
+        <div class="topics-list" id="topics-list">
+          <!-- Topics will be rendered here -->
+        </div>
+      </section>
+
+      <!-- Practice View -->
+      <section id="practice-view" class="view">
+        <button class="back-btn" id="back-btn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M19 12H5M12 19l-7-7 7-7"/>
+          </svg>
+          返回
+        </button>
+
+        <div class="practice-container">
+          <!-- Topic Info -->
+          <div class="topic-info">
+            <span class="topic-badge" id="practice-part">Part 1</span>
+            <h2 class="topic-title" id="practice-title">Food</h2>
+          </div>
+
+          <!-- Questions -->
+          <div class="questions-card" id="questions-card">
+            <!-- Questions will be rendered here -->
+          </div>
+
+          <!-- Cue Card (Part 2 only) -->
+          <div class="cue-card hidden" id="cue-card">
+            <h3>Cue Card</h3>
+            <pre id="cue-card-content"></pre>
+          </div>
+
+          <!-- Timer (Part 2 only) -->
+          <div class="timer-container hidden" id="timer-container">
+            <div class="timer-ring">
+              <svg class="timer-svg" viewBox="0 0 120 120">
+                <circle class="timer-bg" cx="60" cy="60" r="54"/>
+                <circle class="timer-progress" cx="60" cy="60" r="54" id="timer-progress"/>
+              </svg>
+              <div class="timer-display">
+                <span class="timer-time" id="timer-time">02:00</span>
+                <span class="timer-label">剩余时间</span>
+              </div>
+            </div>
+            <div class="timer-controls">
+              <button class="timer-btn" id="timer-start">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <polygon points="5,3 19,12 5,21"/>
+                </svg>
+                开始
+              </button>
+              <button class="timer-btn hidden" id="timer-pause">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <rect x="6" y="4" width="4" height="16"/>
+                  <rect x="14" y="4" width="4" height="16"/>
+                </svg>
+                暂停
+              </button>
+              <button class="timer-btn secondary hidden" id="timer-reset">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/>
+                  <path d="M3 3v5h5"/>
+                </svg>
+                重置
+              </button>
+            </div>
+          </div>
+
+          <!-- Answer Section -->
+          <div class="answer-section">
+            <div class="answer-header">
+              <h3>参考答案</h3>
+              <div class="language-toggle">
+                <button class="lang-btn active" data-lang="en">English</button>
+                <button class="lang-btn" data-lang="cn">中文</button>
+              </div>
+              <button class="copy-btn" id="copy-answer">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+                </svg>
+                复制
+              </button>
+            </div>
+            <div class="answer-card">
+              <p class="answer-text" id="answer-text"></p>
+            </div>
+          </div>
+
+          <!-- Part 3 Questions (Part 2 topic) -->
+          <div class="part3-questions hidden" id="part3-questions">
+            <h3>Part 3 题目</h3>
+            <ul id="part3-list"></ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Record View -->
+      <section id="record-view" class="view">
+        <div class="view-header">
+          <h1>录音练习</h1>
+          <p class="subtitle">录制你的口语回答并分析</p>
+        </div>
+
+        <div class="record-container">
+          <!-- Recording Card -->
+          <div class="recording-card">
+            <div class="waveform-container" id="waveform-container">
+              <canvas id="waveform-canvas"></canvas>
+              <div class="waveform-placeholder" id="waveform-placeholder">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/>
+                  <path d="M19 10v2a7 7 0 0 1-14 0v-2"/>
+                  <line x1="12" y1="19" x2="12" y2="22"/>
+                </svg>
+                <span>点击开始录音</span>
+              </div>
+            </div>
+
+            <div class="recording-time" id="recording-time">
+              <span class="time-display">00:00</span>
+              <span class="time-label">录音时长</span>
+            </div>
+
+            <div class="recording-controls">
+              <button class="record-btn" id="record-btn">
+                <svg class="mic-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/>
+                  <path d="M19 10v2a7 7 0 0 1-14 0v-2"/>
+                  <line x1="12" y1="19" x2="12" y2="22"/>
+                </svg>
+                <svg class="stop-icon hidden" viewBox="0 0 24 24" fill="currentColor">
+                  <rect x="6" y="6" width="12" height="12" rx="2"/>
+                </svg>
+              </button>
+            </div>
+
+            <div class="recording-status" id="recording-status">
+              点击麦克风开始录音
+            </div>
+
+            <!-- Upload Button -->
+            <div class="upload-section">
+              <span class="upload-divider">或</span>
+              <label class="upload-btn" for="audio-upload">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                  <polyline points="17 8 12 3 7 8"/>
+                  <line x1="12" y1="3" x2="12" y2="15"/>
+                </svg>
+                上传音频
+              </label>
+              <input type="file" id="audio-upload" accept="audio/*" hidden>
+            </div>
+          </div>
+
+          <!-- Playback Controls (after recording) -->
+          <div class="playback-controls hidden" id="playback-controls">
+            <button class="play-btn" id="play-btn">
+              <svg class="play-icon" viewBox="0 0 24 24" fill="currentColor">
+                <polygon points="5,3 19,12 5,21"/>
+              </svg>
+              <svg class="pause-icon hidden" viewBox="0 0 24 24" fill="currentColor">
+                <rect x="6" y="4" width="4" height="16"/>
+                <rect x="14" y="4" width="4" height="16"/>
+              </svg>
+            </button>
+            <div class="playback-progress">
+              <div class="progress-bar" id="progress-bar">
+                <div class="progress-fill" id="progress-fill"></div>
+              </div>
+              <span class="progress-time" id="progress-time">0:00 / 0:00</span>
+            </div>
+          </div>
+
+          <!-- Analysis Section -->
+          <div class="analysis-card hidden" id="analysis-card">
+            <h3>语音分析</h3>
+            <div class="analysis-grid">
+              <div class="analysis-item">
+                <div class="analysis-circle" id="fluency-score">
+                  <span class="score">--</span>
+                </div>
+                <span class="analysis-label">流利度</span>
+              </div>
+              <div class="analysis-item">
+                <div class="analysis-circle" id="pronunciation-score">
+                  <span class="score">--</span>
+                </div>
+                <span class="analysis-label">发音</span>
+              </div>
+              <div class="analysis-item">
+                <div class="analysis-circle" id="vocabulary-score">
+                  <span class="score">--</span>
+                </div>
+                <span class="analysis-label">词汇</span>
+              </div>
+              <div class="analysis-item">
+                <div class="analysis-circle" id="grammar-score">
+                  <span class="score">--</span>
+                </div>
+                <span class="analysis-label">语法</span>
+              </div>
+            </div>
+            <div class="analysis-feedback">
+              <h4>改进建议</h4>
+              <ul id="feedback-list">
+                <li>建议适当放慢语速，注意单词结尾的发音</li>
+                <li>可以多使用一些连接词使表达更连贯</li>
+                <li>注意定冠词"the"的使用场景</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Homework View -->
+      <section id="homework-view" class="view">
+        <div class="view-header">
+          <h1>作业批改</h1>
+          <p class="subtitle">上传你的口语录音，获得专业反馈</p>
+        </div>
+
+        <div class="homework-container">
+          <!-- Homework Form -->
+          <div class="homework-form">
+            <div class="form-group">
+              <label>选择题目</label>
+              <select id="homework-topic">
+                <option value="">-- 请选择 Part 2 题目 --</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label>上传录音</label>
+              <div class="file-upload-area" id="file-upload-area">
+                <input type="file" id="homework-audio" accept="audio/*">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                  <polyline points="17 8 12 3 7 8"/>
+                  <line x1="12" y1="3" x2="12" y2="15"/>
+                </svg>
+                <span>点击或拖拽上传音频文件</span>
+                <span class="file-hint">支持 MP3, WAV, M4A 格式</span>
+              </div>
+              <div class="file-name hidden" id="file-name"></div>
+            </div>
+
+            <button class="submit-btn" id="submit-homework" disabled>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="22" y1="2" x2="11" y2="13"/>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+              </svg>
+              提交批改
+            </button>
+          </div>
+
+          <!-- Grading Result -->
+          <div class="grading-result hidden" id="grading-result">
+            <div class="result-header">
+              <h3>批改结果</h3>
+              <span class="result-badge">AI 智能分析</span>
+            </div>
+
+            <div class="overall-score">
+              <div class="score-circle" id="overall-score">
+                <span class="score-value">--</span>
+                <span class="score-label">总分</span>
+              </div>
+            </div>
+
+            <div class="score-details">
+              <div class="score-item">
+                <div class="score-bar">
+                  <div class="score-fill" id="hw-fluency" style="width: 0%"></div>
+                </div>
+                <div class="score-info">
+                  <span class="score-name">流利度</span>
+                  <span class="score-num" id="hw-fluency-num">0</span>
+                </div>
+              </div>
+              <div class="score-item">
+                <div class="score-bar">
+                  <div class="score-fill" id="hw-pronunciation" style="width: 0%"></div>
+                </div>
+                <div class="score-info">
+                  <span class="score-name">发音</span>
+                  <span class="score-num" id="hw-pronunciation-num">0</span>
+                </div>
+              </div>
+              <div class="score-item">
+                <div class="score-bar">
+                  <div class="score-fill" id="hw-vocabulary" style="width: 0%"></div>
+                </div>
+                <div class="score-info">
+                  <span class="score-name">词汇</span>
+                  <span class="score-num" id="hw-vocabulary-num">0</span>
+                </div>
+              </div>
+              <div class="score-item">
+                <div class="score-bar">
+                  <div class="score-fill" id="hw-grammar" style="width: 0%"></div>
+                </div>
+                <div class="score-info">
+                  <span class="score-name">语法</span>
+                  <span class="score-num" id="hw-grammar-num">0</span>
+                </div>
+              </div>
+              <div class="score-item">
+                <div class="score-bar">
+                  <div class="score-fill" id="hw-coherence" style="width: 0%"></div>
+                </div>
+                <div class="score-info">
+                  <span class="score-name">连贯性</span>
+                  <span class="score-num" id="hw-coherence-num">0</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="feedback-section">
+              <h4>详细反馈</h4>
+              <div class="feedback-content" id="feedback-content">
+                <!-- Feedback will be inserted here -->
+              </div>
+            </div>
+
+            <div class="reference-answer">
+              <h4>参考答案对比</h4>
+              <div class="ref-toggle">
+                <button class="lang-btn active" data-lang="en">English</button>
+                <button class="lang-btn" data-lang="cn">中文</button>
+              </div>
+              <div class="ref-content" id="ref-content">
+                <!-- Reference answer will be shown here -->
+              </div>
+            </div>
+
+            <button class="reset-btn" id="reset-homework">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/>
+                <path d="M3 3v5h5"/>
+              </svg>
+              重新提交
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>嘻嘻雅思口语 - 高效备考，自信表达</p>
+    </footer>
+  </div>
+
+  <script src="js/topics.js"></script>
+  <script src="js/timer.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/homework.js"></script>
+  <script src="js/wechat.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
